@@ -1,0 +1,342 @@
+{
+  "_note": "Videos hosted with the app (GitHub release v3, see youtube-audio/videos.js). Each: id, file, bytes, seconds, thumbnail, and either recording (the catalog id it copies: gives title and subtitle, hides its YouTube entry) or title/subtitle/category.",
+  "baseUrl": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/",
+  "videos": [
+    {
+      "id": "YT-016",
+      "recording": "YT-016",
+      "file": "shaaban-elsayad-yt016.mp4",
+      "bytes": 15903575,
+      "seconds": 414,
+      "thumbnail": "shaaban-elsayad-yt016.jpg"
+    },
+    {
+      "id": "YT-021",
+      "recording": "YT-021",
+      "file": "shaaban-elsayad-yt021.mp4",
+      "bytes": 19838392,
+      "seconds": 581,
+      "thumbnail": "shaaban-elsayad-yt021.jpg"
+    },
+    {
+      "id": "YT-022",
+      "recording": "YT-022",
+      "file": "shaaban-elsayad-yt022.mp4",
+      "bytes": 34798336,
+      "seconds": 628,
+      "thumbnail": "shaaban-elsayad-yt022.jpg"
+    },
+    {
+      "id": "YT-042",
+      "recording": "YT-042",
+      "file": "shaaban-elsayad-yt042.mp4",
+      "bytes": 50125597,
+      "seconds": 358,
+      "thumbnail": "shaaban-elsayad-yt042.jpg"
+    },
+    {
+      "id": "YT-048",
+      "recording": "YT-048",
+      "file": "shaaban-elsayad-yt048.mp4",
+      "bytes": 9840638,
+      "seconds": 275,
+      "thumbnail": "shaaban-elsayad-yt048.jpg"
+    },
+    {
+      "id": "YT-050",
+      "recording": "YT-050",
+      "file": "shaaban-elsayad-yt050.mp4",
+      "bytes": 14812990,
+      "seconds": 619,
+      "thumbnail": "shaaban-elsayad-yt050.jpg"
+    },
+    {
+      "id": "YT-066",
+      "recording": "YT-066",
+      "file": "shaaban-elsayad-yt066.mp4",
+      "bytes": 65698508,
+      "seconds": 526,
+      "thumbnail": "shaaban-elsayad-yt066.jpg"
+    },
+    {
+      "id": "YT-075",
+      "recording": "YT-075",
+      "file": "shaaban-elsayad-yt075.mp4",
+      "bytes": 58608894,
+      "seconds": 1808,
+      "thumbnail": "shaaban-elsayad-yt075.jpg"
+    },
+    {
+      "id": "YT-104",
+      "recording": "YT-104",
+      "file": "shaaban-elsayad-yt104.mp4",
+      "bytes": 49482235,
+      "seconds": 1471,
+      "thumbnail": "shaaban-elsayad-yt104.jpg"
+    },
+    {
+      "id": "YT-113",
+      "recording": "YT-113",
+      "file": "shaaban-elsayad-yt113.mp4",
+      "bytes": 30787616,
+      "seconds": 649,
+      "thumbnail": "shaaban-elsayad-yt113.jpg"
+    },
+    {
+      "id": "YT-117",
+      "recording": "YT-117",
+      "file": "shaaban-elsayad-yt117.mp4",
+      "bytes": 81371348,
+      "seconds": 1846,
+      "thumbnail": "shaaban-elsayad-yt117.jpg"
+    },
+    {
+      "id": "YT-119",
+      "recording": "YT-119",
+      "file": "shaaban-elsayad-yt119.mp4",
+      "bytes": 22059971,
+      "seconds": 722,
+      "thumbnail": "shaaban-elsayad-yt119.jpg"
+    },
+    {
+      "id": "YT-140",
+      "recording": "YT-140",
+      "file": "shaaban-elsayad-yt140.mp4",
+      "bytes": 29120757,
+      "seconds": 914,
+      "thumbnail": "shaaban-elsayad-yt140.jpg"
+    },
+    {
+      "id": "YT-153",
+      "recording": "YT-153",
+      "file": "shaaban-elsayad-yt153.mp4",
+      "bytes": 22925019,
+      "seconds": 704,
+      "thumbnail": "shaaban-elsayad-yt153.jpg"
+    },
+    {
+      "id": "YT-187",
+      "recording": "YT-187",
+      "file": "shaaban-elsayad-yt187.mp4",
+      "bytes": 26493676,
+      "seconds": 945,
+      "thumbnail": "shaaban-elsayad-yt187.jpg"
+    },
+    {
+      "id": "YT-201",
+      "recording": "YT-201",
+      "file": "shaaban-elsayad-yt201.mp4",
+      "bytes": 20742914,
+      "seconds": 493,
+      "thumbnail": "shaaban-elsayad-yt201.jpg"
+    },
+    {
+      "id": "YT-204",
+      "recording": "YT-204",
+      "file": "shaaban-elsayad-yt204.mp4",
+      "bytes": 14663874,
+      "seconds": 351,
+      "thumbnail": "shaaban-elsayad-yt204.jpg"
+    },
+    {
+      "id": "YT-205",
+      "recording": "YT-205",
+      "file": "shaaban-elsayad-yt205.mp4",
+      "bytes": 10354074,
+      "seconds": 267,
+      "thumbnail": "shaaban-elsayad-yt205.jpg"
+    },
+    {
+      "id": "YT-269",
+      "recording": "YT-269",
+      "file": "shaaban-elsayad-yt269.mp4",
+      "bytes": 25256438,
+      "seconds": 828,
+      "thumbnail": "shaaban-elsayad-yt269.jpg"
+    },
+    {
+      "id": "YT-274",
+      "recording": "YT-274",
+      "file": "shaaban-elsayad-yt274.mp4",
+      "bytes": 157361885,
+      "seconds": 2556,
+      "thumbnail": "shaaban-elsayad-yt274.jpg"
+    },
+    {
+      "id": "YT-277",
+      "recording": "YT-277",
+      "file": "shaaban-elsayad-yt277.mp4",
+      "bytes": 26555892,
+      "seconds": 828,
+      "thumbnail": "shaaban-elsayad-yt277.jpg"
+    },
+    {
+      "id": "YT-292",
+      "recording": "YT-292",
+      "file": "shaaban-elsayad-yt292.mp4",
+      "bytes": 69731885,
+      "seconds": 2438,
+      "thumbnail": "shaaban-elsayad-yt292.jpg"
+    },
+    {
+      "id": "YT-311",
+      "recording": "YT-311",
+      "file": "shaaban-elsayad-yt311.mp4",
+      "bytes": 18469922,
+      "seconds": 508,
+      "thumbnail": "shaaban-elsayad-yt311.jpg"
+    },
+    {
+      "id": "YT-312",
+      "recording": "YT-312",
+      "file": "shaaban-elsayad-yt312.mp4",
+      "bytes": 20071341,
+      "seconds": 278,
+      "thumbnail": "shaaban-elsayad-yt312.jpg"
+    },
+    {
+      "id": "YT-330",
+      "recording": "YT-330",
+      "file": "shaaban-elsayad-yt330.mp4",
+      "bytes": 60384850,
+      "seconds": 1879,
+      "thumbnail": "shaaban-elsayad-yt330.jpg"
+    },
+    {
+      "id": "YT-341",
+      "recording": "YT-341",
+      "file": "shaaban-elsayad-yt341.mp4",
+      "bytes": 19258459,
+      "seconds": 540,
+      "thumbnail": "shaaban-elsayad-yt341.jpg"
+    },
+    {
+      "id": "YT-359",
+      "recording": "YT-359",
+      "file": "shaaban-elsayad-yt359.mp4",
+      "bytes": 49172387,
+      "seconds": 1178,
+      "thumbnail": "shaaban-elsayad-yt359.jpg"
+    },
+    {
+      "id": "YT-365",
+      "recording": "YT-365",
+      "file": "shaaban-elsayad-yt365.mp4",
+      "bytes": 47029995,
+      "seconds": 1185,
+      "thumbnail": "shaaban-elsayad-yt365.jpg"
+    },
+    {
+      "id": "YT-368",
+      "recording": "YT-368",
+      "file": "shaaban-elsayad-yt368.mp4",
+      "bytes": 23947615,
+      "seconds": 423,
+      "thumbnail": "shaaban-elsayad-yt368.jpg"
+    },
+    {
+      "id": "YT-380",
+      "recording": "YT-380",
+      "file": "shaaban-elsayad-yt380.mp4",
+      "bytes": 38331788,
+      "seconds": 959,
+      "thumbnail": "shaaban-elsayad-yt380.jpg"
+    },
+    {
+      "id": "YT-400",
+      "recording": "YT-400",
+      "file": "shaaban-elsayad-yt400.mp4",
+      "bytes": 18451078,
+      "seconds": 441,
+      "thumbnail": "shaaban-elsayad-yt400.jpg"
+    },
+    {
+      "id": "YT-401",
+      "recording": "YT-401",
+      "file": "shaaban-elsayad-yt401.mp4",
+      "bytes": 26874051,
+      "seconds": 917,
+      "thumbnail": "shaaban-elsayad-yt401.jpg"
+    },
+    {
+      "id": "YT-421",
+      "recording": "YT-421",
+      "file": "shaaban-elsayad-yt421.mp4",
+      "bytes": 5410236,
+      "seconds": 137,
+      "thumbnail": "shaaban-elsayad-yt421.jpg"
+    },
+    {
+      "id": "YT-426",
+      "recording": "YT-426",
+      "file": "shaaban-elsayad-yt426.mp4",
+      "bytes": 53552549,
+      "seconds": 1657,
+      "thumbnail": "shaaban-elsayad-yt426.jpg"
+    },
+    {
+      "id": "YT-440",
+      "recording": "YT-440",
+      "file": "shaaban-elsayad-yt440.mp4",
+      "bytes": 16290104,
+      "seconds": 360,
+      "thumbnail": "shaaban-elsayad-yt440.jpg"
+    },
+    {
+      "id": "YT-441",
+      "recording": "YT-441",
+      "file": "shaaban-elsayad-yt441.mp4",
+      "bytes": 22482849,
+      "seconds": 294,
+      "thumbnail": "shaaban-elsayad-yt441.jpg"
+    },
+    {
+      "id": "YT-467",
+      "recording": "YT-467",
+      "file": "shaaban-elsayad-yt467.mp4",
+      "bytes": 58234178,
+      "seconds": 1640,
+      "thumbnail": "shaaban-elsayad-yt467.jpg"
+    },
+    {
+      "id": "YT-468",
+      "recording": "YT-468",
+      "file": "shaaban-elsayad-yt468.mp4",
+      "bytes": 93697024,
+      "seconds": 749,
+      "thumbnail": "shaaban-elsayad-yt468.jpg"
+    },
+    {
+      "id": "YT-469",
+      "recording": "YT-469",
+      "file": "shaaban-elsayad-yt469.mp4",
+      "bytes": 85197534,
+      "seconds": 4352,
+      "thumbnail": "shaaban-elsayad-yt469.jpg"
+    },
+    {
+      "id": "YT-488",
+      "recording": "YT-488",
+      "file": "shaaban-elsayad-yt488.mp4",
+      "bytes": 85635246,
+      "seconds": 1391,
+      "thumbnail": "shaaban-elsayad-yt488.jpg"
+    },
+    {
+      "id": "YT-501",
+      "recording": "YT-501",
+      "file": "shaaban-elsayad-yt501.mp4",
+      "bytes": 24621120,
+      "seconds": 782,
+      "thumbnail": "shaaban-elsayad-yt501.jpg"
+    },
+    {
+      "id": "YT-516",
+      "recording": "YT-516",
+      "file": "shaaban-elsayad-yt516.mp4",
+      "bytes": 11727808,
+      "seconds": 361,
+      "thumbnail": "shaaban-elsayad-yt516.jpg"
+    }
+  ]
+}
