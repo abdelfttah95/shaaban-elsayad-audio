@@ -1,0 +1,538 @@
+{
+ "baseUrl": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v1/",
+ "tracks": [
+  {
+   "id": "r01",
+   "title": "من سورتي المجادلة والحشر",
+   "surahs": [
+    58,
+    59
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2269,
+   "file": "shaaban-elsayad-r01.m4a",
+   "bytes": 27624644
+  },
+  {
+   "id": "r02",
+   "title": "تلاوة مرتّلة من سورة الأعراف (127–170)",
+   "surahs": [
+    7
+   ],
+   "place": null,
+   "year": null,
+   "type": "murattal",
+   "note": null,
+   "seconds": 1129,
+   "file": "shaaban-elsayad-r02.m4a",
+   "bytes": 22769210
+  },
+  {
+   "id": "r03",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": "السرادق المقام بساحة قصر عابدين",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2005,
+   "file": "shaaban-elsayad-r03.m4a",
+   "bytes": 24408902
+  },
+  {
+   "id": "r04",
+   "title": "«يا عبادي الذين آمنوا إن أرضي واسعة فإياي فاعبدون»",
+   "surahs": [
+    29
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 905,
+   "file": "shaaban-elsayad-r04.m4a",
+   "bytes": 11017727
+  },
+  {
+   "id": "r05",
+   "title": "«محمد رسول الله»",
+   "surahs": [
+    48
+   ],
+   "place": "مسجد أبو العباس المرسي بالإسكندرية",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 1393,
+   "file": "shaaban-elsayad-r05.m4a",
+   "bytes": 16955605
+  },
+  {
+   "id": "r06",
+   "title": "«يستفتونك قل الله يفتيكم في الكلالة»",
+   "surahs": [
+    4
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 496,
+   "file": "shaaban-elsayad-r06.m4a",
+   "bytes": 6035034
+  },
+  {
+   "id": "r07",
+   "title": "«ولا تنكحوا المشركين حتى يؤمنوا»",
+   "surahs": [
+    2
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 812,
+   "file": "shaaban-elsayad-r07.m4a",
+   "bytes": 9886698
+  },
+  {
+   "id": "r08",
+   "title": "«وأزلفت الجنة للمتقين غير بعيد»",
+   "surahs": [
+    50
+   ],
+   "place": null,
+   "year": "الستينات",
+   "type": null,
+   "note": null,
+   "seconds": 2193,
+   "file": "shaaban-elsayad-r08.m4a",
+   "bytes": 26580046
+  },
+  {
+   "id": "r09",
+   "title": "من سورة الأعراف",
+   "surahs": [
+    7
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 951,
+   "file": "shaaban-elsayad-r09.m4a",
+   "bytes": 11591809
+  },
+  {
+   "id": "r10",
+   "title": "«فاختلف الأحزاب من بينهم»",
+   "surahs": [],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": "من أروع ما قرأ",
+   "seconds": 666,
+   "file": "shaaban-elsayad-r10.m4a",
+   "bytes": 8109335
+  },
+  {
+   "id": "r11",
+   "title": "قصار السور",
+   "surahs": [],
+   "place": "مسجد الإمام الحسين",
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 952,
+   "file": "shaaban-elsayad-r11.m4a",
+   "bytes": 11637481
+  },
+  {
+   "id": "r12",
+   "title": "«ولقد نادانا نوح فلنعم المجيبون»",
+   "surahs": [
+    37
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 618,
+   "file": "shaaban-elsayad-r12.m4a",
+   "bytes": 7593327
+  },
+  {
+   "id": "r13",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": "مسجد السيد البدوي",
+   "year": "1976",
+   "type": "fajr",
+   "note": null,
+   "seconds": 972,
+   "file": "shaaban-elsayad-r13.m4a",
+   "bytes": 11900374
+  },
+  {
+   "id": "r14",
+   "title": "«وقالوا اتخذ الرحمن ولدا»",
+   "surahs": [],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 674,
+   "file": "shaaban-elsayad-r14.m4a",
+   "bytes": 8209393
+  },
+  {
+   "id": "r15",
+   "title": "«إذ قال الحواريون يا عيسى ابن مريم»",
+   "surahs": [
+    5
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 832,
+   "file": "shaaban-elsayad-r15.m4a",
+   "bytes": 10188900
+  },
+  {
+   "id": "r16",
+   "title": "من سورة يوسف",
+   "surahs": [
+    12
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1375,
+   "file": "shaaban-elsayad-r16.m4a",
+   "bytes": 16741649
+  },
+  {
+   "id": "r17",
+   "title": "«ولقد آتينا داود وسليمان علما»",
+   "surahs": [
+    27
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 950,
+   "file": "shaaban-elsayad-r17.m4a",
+   "bytes": 11584315
+  },
+  {
+   "id": "r18",
+   "title": "تلاوة كاملة من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1886,
+   "file": "shaaban-elsayad-r18.m4a",
+   "bytes": 22954670
+  },
+  {
+   "id": "r19",
+   "title": "سورتا الشمس والليل",
+   "surahs": [
+    91,
+    92
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 426,
+   "file": "shaaban-elsayad-r19.m4a",
+   "bytes": 5191160
+  },
+  {
+   "id": "r20",
+   "title": "أواخر الشورى وأوائل الزخرف",
+   "surahs": [
+    42,
+    43
+   ],
+   "place": null,
+   "year": null,
+   "type": "murattal",
+   "note": null,
+   "seconds": 576,
+   "file": "shaaban-elsayad-r20.m4a",
+   "bytes": 11628175
+  },
+  {
+   "id": "r21",
+   "title": "«إن الله وملائكته يصلون على النبي»",
+   "surahs": [
+    33
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 139,
+   "file": "shaaban-elsayad-r21.m4a",
+   "bytes": 1691031
+  },
+  {
+   "id": "r22",
+   "title": "«إن الذين قالوا ربنا الله ثم استقاموا»",
+   "surahs": [],
+   "place": null,
+   "year": "الثمانينات",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1550,
+   "file": "shaaban-elsayad-r22.m4a",
+   "bytes": 18864782
+  },
+  {
+   "id": "r23",
+   "title": "«إن تدعوهم لا يسمعوا دعاءكم»",
+   "surahs": [
+    35
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 960,
+   "file": "shaaban-elsayad-r23.m4a",
+   "bytes": 11689289
+  },
+  {
+   "id": "r24",
+   "title": "«إنما المؤمنون الذين إذا ذكر الله وجلت قلوبهم»",
+   "surahs": [
+    8
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 287,
+   "file": "shaaban-elsayad-r24.m4a",
+   "bytes": 3498943
+  },
+  {
+   "id": "r25",
+   "title": "«لتبلون في أموالكم وأنفسكم»",
+   "surahs": [
+    3
+   ],
+   "place": null,
+   "year": null,
+   "type": "hafla",
+   "note": null,
+   "seconds": 1533,
+   "file": "shaaban-elsayad-r25.m4a",
+   "bytes": 18676307
+  },
+  {
+   "id": "r26",
+   "title": "«إن هذا القرآن يهدي للتي هي أقوم»",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": "أمسية نادرة",
+   "seconds": 2062,
+   "file": "shaaban-elsayad-r26.m4a",
+   "bytes": 25105152
+  },
+  {
+   "id": "r27",
+   "title": "«ما أصابك من حسنة فمن الله»",
+   "surahs": [
+    4
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": "fajr",
+   "note": "فجر رمضان",
+   "seconds": 1138,
+   "file": "shaaban-elsayad-r27.m4a",
+   "bytes": 13903685
+  },
+  {
+   "id": "r28",
+   "title": "«قال رب اشرح لي صدري»",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 336,
+   "file": "shaaban-elsayad-r28.m4a",
+   "bytes": 4118845
+  },
+  {
+   "id": "r29",
+   "title": "«إن تتوبا إلى الله فقد صغت قلوبكما»",
+   "surahs": [
+    66
+   ],
+   "place": "مسجد عبد الوهاب الشعراني",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 1336,
+   "file": "shaaban-elsayad-r29.m4a",
+   "bytes": 16260860
+  },
+  {
+   "id": "r30",
+   "title": "«وقاتلوهم حتى لا تكون فتنة ويكون الدين لله»",
+   "surahs": [
+    2
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1174,
+   "file": "shaaban-elsayad-r30.m4a",
+   "bytes": 14305922
+  },
+  {
+   "id": "r31",
+   "title": "«وابتلوا اليتامى حتى إذا بلغوا النكاح»",
+   "surahs": [
+    4
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1214,
+   "file": "shaaban-elsayad-r31.m4a",
+   "bytes": 14780711
+  },
+  {
+   "id": "r32",
+   "title": "من سورة النجم",
+   "surahs": [
+    53
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 396,
+   "file": "shaaban-elsayad-r32.m4a",
+   "bytes": 12738513
+  },
+  {
+   "id": "r33",
+   "title": "«اذهبوا بقميصي هذا فألقوه على وجه أبي يأت بصيرا»",
+   "surahs": [
+    12
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 720,
+   "file": "shaaban-elsayad-r33.m4a",
+   "bytes": 8787775
+  },
+  {
+   "id": "r34",
+   "title": "«إنا نحن نزلنا عليك القرآن تنزيلا»",
+   "surahs": [
+    76
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1487,
+   "file": "shaaban-elsayad-r34.m4a",
+   "bytes": 18145671
+  },
+  {
+   "id": "r35",
+   "title": "«ثم أرسلنا موسى وأخاه هارون بآياتنا وسلطان مبين»",
+   "surahs": [
+    23
+   ],
+   "place": null,
+   "year": "1982",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1391,
+   "file": "shaaban-elsayad-r35.m4a",
+   "bytes": 28175074
+  },
+  {
+   "id": "r36",
+   "title": "«الذين آمنوا وتطمئن قلوبهم بذكر الله»",
+   "surahs": [
+    13
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 423,
+   "file": "shaaban-elsayad-r36.m4a",
+   "bytes": 5033182
+  },
+  {
+   "id": "r37",
+   "title": "«وتوكل على الحي الذي لا يموت»",
+   "surahs": [
+    25
+   ],
+   "place": "السرادق المقام بساحة قصر عابدين",
+   "year": "1980",
+   "type": null,
+   "note": null,
+   "seconds": 1348,
+   "file": "shaaban-elsayad-r37.mp3",
+   "bytes": 32356981
+  },
+  {
+   "id": "r38",
+   "title": "«وقال الذين كفروا لرسلهم لنخرجنكم من أرضنا»",
+   "surahs": [
+    14
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1778,
+   "file": "shaaban-elsayad-r38.mp3",
+   "bytes": 42668243
+  }
+ ],
+ "biography": {
+  "title": "السيرة الذاتية للشيخ شعبان عبد العزيز الصياد: قصة حياة",
+  "seconds": 2627,
+  "file": "shaaban-elsayad-biography.m4a",
+  "bytes": 31984032
+ }
+}
