@@ -1,0 +1,2957 @@
+{
+ "source": "t.me/Syyyadd",
+ "baseUrl": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v2/",
+ "tracks": [
+  {
+   "id": "t001",
+   "title": "من سورة المؤمنون",
+   "surahs": [
+    23
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3070,
+   "file": "shaaban-elsayad-t001.mp3",
+   "bytes": 6100000
+  },
+  {
+   "id": "t002",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3355,
+   "file": "shaaban-elsayad-t002.mp3",
+   "bytes": 26800000
+  },
+  {
+   "id": "t003",
+   "title": "من سورتي المجادلة والحشر",
+   "surahs": [
+    58,
+    59
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1977",
+   "type": "fajr",
+   "note": null,
+   "seconds": 2392,
+   "file": "shaaban-elsayad-t003.mp3",
+   "bytes": 38300000
+  },
+  {
+   "id": "t004",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": null,
+   "type": "hafla",
+   "note": null,
+   "seconds": 3600,
+   "file": "shaaban-elsayad-t004.mp3",
+   "bytes": 14400000
+  },
+  {
+   "id": "t006",
+   "title": "من سورة الفرقان",
+   "surahs": [
+    25
+   ],
+   "place": "شبراهور",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3392,
+   "file": "shaaban-elsayad-t006.mp3",
+   "bytes": 27100000
+  },
+  {
+   "id": "t007",
+   "title": "من سورة التحريم",
+   "surahs": [
+    66
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1977",
+   "type": "hafla",
+   "note": null,
+   "seconds": 1651,
+   "file": "shaaban-elsayad-t007.mp3",
+   "bytes": 33000000
+  },
+  {
+   "id": "t008",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1536,
+   "file": "shaaban-elsayad-t008.mp3",
+   "bytes": 12300000
+  },
+  {
+   "id": "t009",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": null,
+   "year": null,
+   "type": "hafla",
+   "note": null,
+   "seconds": 3663,
+   "file": "shaaban-elsayad-t009.mp3",
+   "bytes": 14700000
+  },
+  {
+   "id": "t010",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1831,
+   "file": "shaaban-elsayad-t010.mp3",
+   "bytes": 29300000
+  },
+  {
+   "id": "t011",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1985,
+   "file": "shaaban-elsayad-t011.mp3",
+   "bytes": 31800000
+  },
+  {
+   "id": "t012",
+   "title": "من سورة الصافات",
+   "surahs": [
+    37
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1810,
+   "file": "shaaban-elsayad-t012.mp3",
+   "bytes": 7200000
+  },
+  {
+   "id": "t013",
+   "title": "من سورة القصص",
+   "surahs": [
+    28
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": "النسخة الأصلية",
+   "seconds": 1908,
+   "file": "shaaban-elsayad-t013.mp3",
+   "bytes": 7600000
+  },
+  {
+   "id": "t014",
+   "title": "من سورة الفرقان",
+   "surahs": [
+    25
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1884,
+   "file": "shaaban-elsayad-t014.mp3",
+   "bytes": 30500000
+  },
+  {
+   "id": "t015",
+   "title": "من سور الفتح والنازعات والتين والعلق",
+   "surahs": [
+    48,
+    79,
+    95,
+    96
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2558,
+   "file": "shaaban-elsayad-t015.mp3",
+   "bytes": 20500000
+  },
+  {
+   "id": "t016",
+   "title": "من سورتي مريم وطه",
+   "surahs": [
+    19,
+    20
+   ],
+   "place": "جزي",
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 3135,
+   "file": "shaaban-elsayad-t016.mp3",
+   "bytes": 12500000
+  },
+  {
+   "id": "t017",
+   "title": "من سورتي الإنسان والنازعات",
+   "surahs": [
+    76,
+    79
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1961,
+   "file": "shaaban-elsayad-t017.mp3",
+   "bytes": 47100000
+  },
+  {
+   "id": "t018",
+   "title": "من سور الأنعام والنازعات والأعلى",
+   "surahs": [
+    6,
+    79,
+    87
+   ],
+   "place": "منوف",
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 2171,
+   "file": "shaaban-elsayad-t018.mp3",
+   "bytes": 34700000
+  },
+  {
+   "id": "t019",
+   "title": "من سورتي القلم والحاقة",
+   "surahs": [
+    68,
+    69
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": "النسخة الأصلية",
+   "seconds": 1962,
+   "file": "shaaban-elsayad-t019.mp3",
+   "bytes": 31400000
+  },
+  {
+   "id": "t021",
+   "title": "من سورتي النجم والقمر",
+   "surahs": [
+    53,
+    54
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 2606,
+   "file": "shaaban-elsayad-t021.mp3",
+   "bytes": 41700000
+  },
+  {
+   "id": "t022",
+   "title": "من سورة الإنسان",
+   "surahs": [
+    76
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1981",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1629,
+   "file": "shaaban-elsayad-t022.mp3",
+   "bytes": 26100000
+  },
+  {
+   "id": "t024",
+   "title": "من سورة إبراهيم",
+   "surahs": [
+    14
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2253,
+   "file": "shaaban-elsayad-t024.mp3",
+   "bytes": 9000000
+  },
+  {
+   "id": "t025",
+   "title": "من سور الإنسان والنازعات والطارق والبلد",
+   "surahs": [
+    76,
+    79,
+    86,
+    90
+   ],
+   "place": null,
+   "year": null,
+   "type": "hafla",
+   "note": null,
+   "seconds": 2634,
+   "file": "shaaban-elsayad-t025.mp3",
+   "bytes": 42200000
+  },
+  {
+   "id": "t026",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 1358,
+   "file": "shaaban-elsayad-t026.mp3",
+   "bytes": 21700000
+  },
+  {
+   "id": "t027",
+   "title": "من سورة مريم",
+   "surahs": [
+    19
+   ],
+   "place": "كفر العمار",
+   "year": null,
+   "type": null,
+   "note": "النسخة الأصلية",
+   "seconds": 2250,
+   "file": "shaaban-elsayad-t027.mp3",
+   "bytes": 36000000
+  },
+  {
+   "id": "t028",
+   "title": "من سورة المؤمنون",
+   "surahs": [
+    23
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1842,
+   "file": "shaaban-elsayad-t028.mp3",
+   "bytes": 29500000
+  },
+  {
+   "id": "t029",
+   "title": "من سورة النمل",
+   "surahs": [
+    27
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1980",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1844,
+   "file": "shaaban-elsayad-t029.mp3",
+   "bytes": 73800000
+  },
+  {
+   "id": "t030",
+   "title": "من سورتي الفرقان والنازعات",
+   "surahs": [
+    25,
+    79
+   ],
+   "place": "سلامون",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3487,
+   "file": "shaaban-elsayad-t030.mp3",
+   "bytes": 56000000
+  },
+  {
+   "id": "t031",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2224,
+   "file": "shaaban-elsayad-t031.mp3",
+   "bytes": 35600000
+  },
+  {
+   "id": "t032",
+   "title": "من سورتي الفرقان والنازعات",
+   "surahs": [
+    25,
+    79
+   ],
+   "place": "سلامون",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3444,
+   "file": "shaaban-elsayad-t032.mp3",
+   "bytes": 13700000
+  },
+  {
+   "id": "t033",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "نوب طريف",
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 3103,
+   "file": "shaaban-elsayad-t033.mp3",
+   "bytes": 24800000
+  },
+  {
+   "id": "t034",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "كوم الضبع",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2790,
+   "file": "shaaban-elsayad-t034.mp3",
+   "bytes": 44700000
+  },
+  {
+   "id": "t035",
+   "title": "من سورة الفجر",
+   "surahs": [
+    89
+   ],
+   "place": "الفرعونية",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1097,
+   "file": "shaaban-elsayad-t035.mp3",
+   "bytes": 17600000
+  },
+  {
+   "id": "t036",
+   "title": "من سورتي القيامة والتكوير",
+   "surahs": [
+    75,
+    81
+   ],
+   "place": null,
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 1384,
+   "file": "shaaban-elsayad-t036.mp3",
+   "bytes": 33200000
+  },
+  {
+   "id": "t037",
+   "title": "من سورتي النساء والمائدة",
+   "surahs": [
+    4,
+    5
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1706,
+   "file": "shaaban-elsayad-t037.mp3",
+   "bytes": 27300000
+  },
+  {
+   "id": "t039",
+   "title": "من سورة الأنفال",
+   "surahs": [
+    8
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1665,
+   "file": "shaaban-elsayad-t039.mp3",
+   "bytes": 40000000
+  },
+  {
+   "id": "t040",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 535,
+   "file": "shaaban-elsayad-t040.mp3",
+   "bytes": 12800000
+  },
+  {
+   "id": "t041",
+   "title": "من سورة إبراهيم",
+   "surahs": [
+    14
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2240,
+   "file": "shaaban-elsayad-t041.mp3",
+   "bytes": 35800000
+  },
+  {
+   "id": "t042",
+   "title": "من سورة يوسف",
+   "surahs": [
+    12
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2624,
+   "file": "shaaban-elsayad-t042.mp3",
+   "bytes": 63000000
+  },
+  {
+   "id": "t043",
+   "title": "من سورتي التوبة والعلق",
+   "surahs": [
+    9,
+    96
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1981",
+   "type": "hafla",
+   "note": null,
+   "seconds": 1570,
+   "file": "shaaban-elsayad-t043.mp3",
+   "bytes": 25100000
+  },
+  {
+   "id": "t044",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1985",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1630,
+   "file": "shaaban-elsayad-t044.mp3",
+   "bytes": 26100000
+  },
+  {
+   "id": "t045",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": null,
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 3000,
+   "file": "shaaban-elsayad-t045.mp3",
+   "bytes": 48000000
+  },
+  {
+   "id": "t046",
+   "title": "من سورة الأحزاب",
+   "surahs": [
+    33
+   ],
+   "place": null,
+   "year": null,
+   "type": "hafla",
+   "note": null,
+   "seconds": 1747,
+   "file": "shaaban-elsayad-t046.mp3",
+   "bytes": 28000000
+  },
+  {
+   "id": "t047",
+   "title": "من سورتي النجم والقمر",
+   "surahs": [
+    53,
+    54
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": null,
+   "type": "hafla",
+   "note": null,
+   "seconds": 1785,
+   "file": "shaaban-elsayad-t047.mp3",
+   "bytes": 42800000
+  },
+  {
+   "id": "t048",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3787,
+   "file": "shaaban-elsayad-t048.mp3",
+   "bytes": 15200000
+  },
+  {
+   "id": "t049",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": "كفر الشيخ",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2879,
+   "file": "shaaban-elsayad-t049.m4a",
+   "bytes": 35100000
+  },
+  {
+   "id": "t051",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1981",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1802,
+   "file": "shaaban-elsayad-t051.mp3",
+   "bytes": 28800000
+  },
+  {
+   "id": "t052",
+   "title": "من سورتي طه والنازعات",
+   "surahs": [
+    20,
+    79
+   ],
+   "place": null,
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 2470,
+   "file": "shaaban-elsayad-t052.mp3",
+   "bytes": 19800000
+  },
+  {
+   "id": "t053",
+   "title": "من سورتي المنافقون والتغابن",
+   "surahs": [
+    63,
+    64
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3619,
+   "file": "shaaban-elsayad-t053.mp3",
+   "bytes": 7400000
+  },
+  {
+   "id": "t055",
+   "title": "من سور الفرقان والنازعات والعلق",
+   "surahs": [
+    25,
+    79,
+    96
+   ],
+   "place": "الإسكندرية",
+   "year": "1982",
+   "type": null,
+   "note": null,
+   "seconds": 2812,
+   "file": "shaaban-elsayad-t055.mp3",
+   "bytes": 45000000
+  },
+  {
+   "id": "t056",
+   "title": "من سور الفتح والنازعات والشمس",
+   "surahs": [
+    48,
+    79,
+    91
+   ],
+   "place": "مسجد المتيم بالإسكندرية",
+   "year": null,
+   "type": "hafla",
+   "note": null,
+   "seconds": 1849,
+   "file": "shaaban-elsayad-t056.mp3",
+   "bytes": 14800000
+  },
+  {
+   "id": "t057",
+   "title": "من سورة العنكبوت",
+   "surahs": [
+    29
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 4418,
+   "file": "shaaban-elsayad-t057.mp3",
+   "bytes": 8800000
+  },
+  {
+   "id": "t058",
+   "title": "من سورة الكهف",
+   "surahs": [
+    18
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1981",
+   "type": "fajr",
+   "note": "وفيها: «وترى الشمس»",
+   "seconds": 1912,
+   "file": "shaaban-elsayad-t058.mp3",
+   "bytes": 30600000
+  },
+  {
+   "id": "t059",
+   "title": "من سورة الكهف",
+   "surahs": [
+    18
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1545,
+   "file": "shaaban-elsayad-t059.mp3",
+   "bytes": 13400000
+  },
+  {
+   "id": "t060",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 1837,
+   "file": "shaaban-elsayad-t060.mp3",
+   "bytes": 29400000
+  },
+  {
+   "id": "t061",
+   "title": "من سورتي الإنسان والطارق",
+   "surahs": [
+    76,
+    86
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 2297,
+   "file": "shaaban-elsayad-t061.mp3",
+   "bytes": 55100000
+  },
+  {
+   "id": "t062",
+   "title": "من سورة الجاثية",
+   "surahs": [
+    45
+   ],
+   "place": "مسجد الشبراوي",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 2398,
+   "file": "shaaban-elsayad-t062.mp3",
+   "bytes": 38400000
+  },
+  {
+   "id": "t063",
+   "title": "من سورة العنكبوت",
+   "surahs": [
+    29
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2247,
+   "file": "shaaban-elsayad-t063.mp3",
+   "bytes": 71900000
+  },
+  {
+   "id": "t064",
+   "title": "من سورة الأنبياء",
+   "surahs": [
+    21
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1977",
+   "type": "fajr",
+   "note": "وفيها: «ونضع الموازين القسط ليوم القيامة»",
+   "seconds": 4021,
+   "file": "shaaban-elsayad-t064.mp3",
+   "bytes": 13700000
+  },
+  {
+   "id": "t065",
+   "title": "من سورة المائدة",
+   "surahs": [
+    5
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 2019,
+   "file": "shaaban-elsayad-t065.mp3",
+   "bytes": 43400000
+  },
+  {
+   "id": "t068",
+   "title": "من سورة هود",
+   "surahs": [
+    11
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": "النسخة الأصلية",
+   "seconds": 2386,
+   "file": "shaaban-elsayad-t068.mp3",
+   "bytes": 38200000
+  },
+  {
+   "id": "t069",
+   "title": "من سورتي المائدة والنازعات",
+   "surahs": [
+    5,
+    79
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": "1980",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1604,
+   "file": "shaaban-elsayad-t069.mp3",
+   "bytes": 12800000
+  },
+  {
+   "id": "t070",
+   "title": "من سورتي ق والذاريات",
+   "surahs": [
+    50,
+    51
+   ],
+   "place": null,
+   "year": "1974",
+   "type": null,
+   "note": null,
+   "seconds": 2735,
+   "file": "shaaban-elsayad-t070.mp3",
+   "bytes": 87500000
+  },
+  {
+   "id": "t071",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 2645,
+   "file": "shaaban-elsayad-t071.mp3",
+   "bytes": 63500000
+  },
+  {
+   "id": "t072",
+   "title": "من سورة القصص",
+   "surahs": [
+    28
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1801,
+   "file": "shaaban-elsayad-t072.mp3",
+   "bytes": 28800000
+  },
+  {
+   "id": "t073",
+   "title": "من سورة الصافات",
+   "surahs": [
+    37
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1980",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1798,
+   "file": "shaaban-elsayad-t073.mp3",
+   "bytes": 28800000
+  },
+  {
+   "id": "t074",
+   "title": "من سورتي السجدة والأحزاب",
+   "surahs": [
+    32,
+    33
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1984",
+   "type": "fajr",
+   "note": "النسخة الأصلية",
+   "seconds": 1878,
+   "file": "shaaban-elsayad-t074.mp3",
+   "bytes": 23700000
+  },
+  {
+   "id": "t075",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "eid",
+   "note": null,
+   "seconds": 3175,
+   "file": "shaaban-elsayad-t075.mp3",
+   "bytes": 6400000
+  },
+  {
+   "id": "t076",
+   "title": "من سورة الإنسان",
+   "surahs": [
+    76
+   ],
+   "place": "فوه",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2835,
+   "file": "shaaban-elsayad-t076.mp3",
+   "bytes": 45400000
+  },
+  {
+   "id": "t077",
+   "title": "من سورة الإنسان",
+   "surahs": [
+    76
+   ],
+   "place": "مسجد سيدي شبل",
+   "year": "1975",
+   "type": "jumaa",
+   "note": "أول إذاعة خارجية له على الهواء",
+   "seconds": 3673,
+   "file": "shaaban-elsayad-t077.mp3",
+   "bytes": 14700000
+  },
+  {
+   "id": "t078",
+   "title": "من سورة الزمر",
+   "surahs": [
+    39
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1751,
+   "file": "shaaban-elsayad-t078.mp3",
+   "bytes": 42000000
+  },
+  {
+   "id": "t079",
+   "title": "من سورتي الأحزاب وسبأ",
+   "surahs": [
+    33,
+    34
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": null,
+   "type": "fajr",
+   "note": "النسخة الأصلية",
+   "seconds": 1728,
+   "file": "shaaban-elsayad-t079.mp3",
+   "bytes": 27700000
+  },
+  {
+   "id": "t080",
+   "title": "من سور الفتح والحشر والطارق",
+   "surahs": [
+    48,
+    59,
+    86
+   ],
+   "place": "مسجد المرسي أبو العباس بالإسكندرية",
+   "year": "1977",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1724,
+   "file": "shaaban-elsayad-t080.mp3",
+   "bytes": 68900000
+  },
+  {
+   "id": "t081",
+   "title": "من سورتي القمر والنازعات",
+   "surahs": [
+    54,
+    79
+   ],
+   "place": null,
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 1106,
+   "file": "shaaban-elsayad-t081.mp3",
+   "bytes": 44300000
+  },
+  {
+   "id": "t082",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": "طناح - المنصورة",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3269,
+   "file": "shaaban-elsayad-t082.mp3",
+   "bytes": 130700000
+  },
+  {
+   "id": "t083",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1979",
+   "type": "hafla",
+   "note": "وفيها: «ولقد كرمنا بنى أدم»",
+   "seconds": 1744,
+   "file": "shaaban-elsayad-t083.mp3",
+   "bytes": 41900000
+  },
+  {
+   "id": "t084",
+   "title": "الأذان - مسجد الإمام الشافعي",
+   "surahs": [],
+   "place": "مسجد الإمام الشافعي",
+   "year": null,
+   "type": "adhan",
+   "note": null,
+   "seconds": 276,
+   "file": "shaaban-elsayad-t084.mp3",
+   "bytes": 11000000
+  },
+  {
+   "id": "t085",
+   "title": "الأذان - مسجد الإمام الحسين",
+   "surahs": [],
+   "place": "مسجد الإمام الحسين",
+   "year": null,
+   "type": "adhan",
+   "note": null,
+   "seconds": 237,
+   "file": "shaaban-elsayad-t085.mp3",
+   "bytes": 9500000
+  },
+  {
+   "id": "t086",
+   "title": "الأذان - مسجد الخازندار",
+   "surahs": [],
+   "place": "مسجد الخازندار",
+   "year": null,
+   "type": "adhan",
+   "note": null,
+   "seconds": 219,
+   "file": "shaaban-elsayad-t086.mp3",
+   "bytes": 8800000
+  },
+  {
+   "id": "t087",
+   "title": "من سورتي الأنفال والعلق",
+   "surahs": [
+    8,
+    96
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1978",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1694,
+   "file": "shaaban-elsayad-t087.mp3",
+   "bytes": 47500000
+  },
+  {
+   "id": "t088",
+   "title": "من سورة فصلت",
+   "surahs": [
+    41
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1578,
+   "file": "shaaban-elsayad-t088.mp3",
+   "bytes": 37900000
+  },
+  {
+   "id": "t089",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3968,
+   "file": "shaaban-elsayad-t089.mp3",
+   "bytes": 63500000
+  },
+  {
+   "id": "t090",
+   "title": "من سورتي الأنفال والعلق",
+   "surahs": [
+    8,
+    96
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1978",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1400,
+   "file": "shaaban-elsayad-t090.mp3",
+   "bytes": 22400000
+  },
+  {
+   "id": "t091",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 321,
+   "file": "shaaban-elsayad-t091.mp3",
+   "bytes": 5100000
+  },
+  {
+   "id": "t092",
+   "title": "من سورتي الزمر وغافر",
+   "surahs": [
+    39,
+    40
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 268,
+   "file": "shaaban-elsayad-t092.mp3",
+   "bytes": 4300000
+  },
+  {
+   "id": "t093",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2780,
+   "file": "shaaban-elsayad-t093.mp3",
+   "bytes": 44500000
+  },
+  {
+   "id": "t094",
+   "title": "من سورة فصلت",
+   "surahs": [
+    41
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1982",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1320,
+   "file": "shaaban-elsayad-t094.mp3",
+   "bytes": 21100000
+  },
+  {
+   "id": "t095",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 571,
+   "file": "shaaban-elsayad-t095.mp3",
+   "bytes": 9100000
+  },
+  {
+   "id": "t096",
+   "title": "من سورة المؤمنون",
+   "surahs": [
+    23
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1726,
+   "file": "shaaban-elsayad-t096.mp3",
+   "bytes": 27600000
+  },
+  {
+   "id": "t097",
+   "title": "من سورة النحل",
+   "surahs": [
+    16
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1636,
+   "file": "shaaban-elsayad-t097.mp3",
+   "bytes": 26200000
+  },
+  {
+   "id": "t098",
+   "title": "من سورة الحج",
+   "surahs": [
+    22
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 1602,
+   "file": "shaaban-elsayad-t098.mp3",
+   "bytes": 40700000
+  },
+  {
+   "id": "t099",
+   "title": "من سورتي الحشر والحاقة",
+   "surahs": [
+    59,
+    69
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1282,
+   "file": "shaaban-elsayad-t099.mp3",
+   "bytes": 31500000
+  },
+  {
+   "id": "t100",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": "وفيها: «اذ تصعدون»",
+   "seconds": 1687,
+   "file": "shaaban-elsayad-t100.mp3",
+   "bytes": 42700000
+  },
+  {
+   "id": "t101",
+   "title": "من سورة العنكبوت",
+   "surahs": [
+    29
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 1138,
+   "file": "shaaban-elsayad-t101.mp3",
+   "bytes": 29500000
+  },
+  {
+   "id": "t102",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 1666,
+   "file": "shaaban-elsayad-t102.mp3",
+   "bytes": 31500000
+  },
+  {
+   "id": "t103",
+   "title": "من سورتي الإسراء والعلق",
+   "surahs": [
+    17,
+    96
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1977",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1721,
+   "file": "shaaban-elsayad-t103.mp3",
+   "bytes": 43400000
+  },
+  {
+   "id": "t104",
+   "title": "من سورة المائدة",
+   "surahs": [
+    5
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 1637,
+   "file": "shaaban-elsayad-t104.mp3",
+   "bytes": 41500000
+  },
+  {
+   "id": "t105",
+   "title": "من سورتي الكهف والعلق",
+   "surahs": [
+    18,
+    96
+   ],
+   "place": null,
+   "year": null,
+   "type": "jumaa",
+   "note": null,
+   "seconds": 1499,
+   "file": "shaaban-elsayad-t105.mp3",
+   "bytes": 36000000
+  },
+  {
+   "id": "t106",
+   "title": "من سورتي الأنعام والنصر",
+   "surahs": [
+    6,
+    110
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 585,
+   "file": "shaaban-elsayad-t106.mp3",
+   "bytes": 9400000
+  },
+  {
+   "id": "t107",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": null,
+   "year": null,
+   "type": "fajr",
+   "note": null,
+   "seconds": 2427,
+   "file": "shaaban-elsayad-t107.mp3",
+   "bytes": 38800000
+  },
+  {
+   "id": "t108",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 3147,
+   "file": "shaaban-elsayad-t108.mp3",
+   "bytes": 12600000
+  },
+  {
+   "id": "t110",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 4680,
+   "file": "shaaban-elsayad-t110.mp3",
+   "bytes": 18700000
+  },
+  {
+   "id": "t112",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": "منوف",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2442,
+   "file": "shaaban-elsayad-t112.mp3",
+   "bytes": 39100000
+  },
+  {
+   "id": "t113",
+   "title": "من سورة الأحزاب",
+   "surahs": [
+    33
+   ],
+   "place": "نوب طريف",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3034,
+   "file": "shaaban-elsayad-t113.mp3",
+   "bytes": 24300000
+  },
+  {
+   "id": "t114",
+   "title": "من سورتي النبأ والنازعات",
+   "surahs": [
+    78,
+    79
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1122,
+   "file": "shaaban-elsayad-t114.mp3",
+   "bytes": 4500000
+  },
+  {
+   "id": "t115",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "الباجور",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1584,
+   "file": "shaaban-elsayad-t115.mp3",
+   "bytes": 6300000
+  },
+  {
+   "id": "t116",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": "منوف",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3748,
+   "file": "shaaban-elsayad-t116.mp3",
+   "bytes": 15000000
+  },
+  {
+   "id": "t117",
+   "title": "من سورتي الكهف ومريم",
+   "surahs": [
+    18,
+    19
+   ],
+   "place": "جزي",
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 6502,
+   "file": "shaaban-elsayad-t117.mp3",
+   "bytes": 26000000
+  },
+  {
+   "id": "t118",
+   "title": "من سورتي النجم والقمر",
+   "surahs": [
+    53,
+    54
+   ],
+   "place": "نوب طريف",
+   "year": "1975",
+   "type": "azaa",
+   "note": null,
+   "seconds": 4241,
+   "file": "shaaban-elsayad-t118.mp3",
+   "bytes": 17000000
+  },
+  {
+   "id": "t119",
+   "title": "من سورتي الكهف ومريم",
+   "surahs": [
+    18,
+    19
+   ],
+   "place": "نوب طريف",
+   "year": "الثمانينات",
+   "type": null,
+   "note": null,
+   "seconds": 2759,
+   "file": "shaaban-elsayad-t119.mp3",
+   "bytes": 59300000
+  },
+  {
+   "id": "t120",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": "نوب طريف",
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 6230,
+   "file": "shaaban-elsayad-t120.mp3",
+   "bytes": 24900000
+  },
+  {
+   "id": "t121",
+   "title": "من سور النبأ والنازعات والفجر والبلد",
+   "surahs": [
+    78,
+    79,
+    89,
+    90
+   ],
+   "place": "طناح - المنصورة",
+   "year": "1986",
+   "type": "azaa",
+   "note": "النسخة الأصلية",
+   "seconds": 5806,
+   "file": "shaaban-elsayad-t121.mp3",
+   "bytes": 23200000
+  },
+  {
+   "id": "t122",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": "عشما",
+   "year": null,
+   "type": "azaa",
+   "note": null,
+   "seconds": 6588,
+   "file": "shaaban-elsayad-t122.mp3",
+   "bytes": 26400000
+  },
+  {
+   "id": "t123",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": "سلامون",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 3448,
+   "file": "shaaban-elsayad-t123.mp3",
+   "bytes": 14900000
+  },
+  {
+   "id": "t124",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": "كوم الضبع",
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1633,
+   "file": "shaaban-elsayad-t124.mp3",
+   "bytes": 26100000
+  },
+  {
+   "id": "t125",
+   "title": "من سورة هود",
+   "surahs": [
+    11
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": "1977",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1809,
+   "file": "shaaban-elsayad-t125.mp3",
+   "bytes": 29000000
+  },
+  {
+   "id": "t126",
+   "title": "من سورة الأنفال",
+   "surahs": [
+    8
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1769,
+   "file": "shaaban-elsayad-t126.mp3",
+   "bytes": 28300000
+  },
+  {
+   "id": "t127",
+   "title": "من سورة الفرقان",
+   "surahs": [
+    25
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1985",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1847,
+   "file": "shaaban-elsayad-t127.mp3",
+   "bytes": 29600000
+  },
+  {
+   "id": "t128",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1422,
+   "file": "shaaban-elsayad-t128.mp3",
+   "bytes": 22800000
+  },
+  {
+   "id": "t130",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1651,
+   "file": "shaaban-elsayad-t130.mp3",
+   "bytes": 26400000
+  },
+  {
+   "id": "t131",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1981",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1896,
+   "file": "shaaban-elsayad-t131.mp3",
+   "bytes": 30400000
+  },
+  {
+   "id": "t132",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1980",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1504,
+   "file": "shaaban-elsayad-t132.mp3",
+   "bytes": 24100000
+  },
+  {
+   "id": "t133",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1980",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1285,
+   "file": "shaaban-elsayad-t133.mp3",
+   "bytes": 20600000
+  },
+  {
+   "id": "t134",
+   "title": "من سورة التحريم",
+   "surahs": [
+    66
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1977",
+   "type": "hafla",
+   "note": null,
+   "seconds": 2621,
+   "file": "shaaban-elsayad-t134.mp3",
+   "bytes": 41900000
+  },
+  {
+   "id": "t135",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1989",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1815,
+   "file": "shaaban-elsayad-t135.mp3",
+   "bytes": 29100000
+  },
+  {
+   "id": "t136",
+   "title": "من سور طه والأعلى والإخلاص",
+   "surahs": [
+    20,
+    87,
+    112
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1991",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1649,
+   "file": "shaaban-elsayad-t136.mp3",
+   "bytes": 26400000
+  },
+  {
+   "id": "t137",
+   "title": "من سورة الفرقان",
+   "surahs": [
+    25
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1980",
+   "type": "fajr",
+   "note": "وفيها: «كذلك لنثبت به فؤادك»",
+   "seconds": 3536,
+   "file": "shaaban-elsayad-t137.mp3",
+   "bytes": 7100000
+  },
+  {
+   "id": "t138",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1980",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1657,
+   "file": "shaaban-elsayad-t138.mp3",
+   "bytes": 26500000
+  },
+  {
+   "id": "t141",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1985",
+   "type": "fajr",
+   "note": "وفيها: «ليس عليك هداهم»",
+   "seconds": 1786,
+   "file": "shaaban-elsayad-t141.mp3",
+   "bytes": 28600000
+  },
+  {
+   "id": "t142",
+   "title": "من سورة المائدة",
+   "surahs": [
+    5
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1981",
+   "type": "fajr",
+   "note": "وفيها: «يوم يجمع الله الرسل»",
+   "seconds": 1631,
+   "file": "shaaban-elsayad-t142.mp3",
+   "bytes": 26100000
+  },
+  {
+   "id": "t143",
+   "title": "من سورة يوسف",
+   "surahs": [
+    12
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1976",
+   "type": "fajr",
+   "note": "النسخة الأصلية",
+   "seconds": 2201,
+   "file": "shaaban-elsayad-t143.mp3",
+   "bytes": 70500000
+  },
+  {
+   "id": "t144",
+   "title": "من سورة الأنعام",
+   "surahs": [
+    6
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1762,
+   "file": "shaaban-elsayad-t144.mp3",
+   "bytes": 28200000
+  },
+  {
+   "id": "t145",
+   "title": "من سورتي النجم والقمر",
+   "surahs": [
+    53,
+    54
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1981",
+   "type": "fajr",
+   "note": null,
+   "seconds": 2009,
+   "file": "shaaban-elsayad-t145.mp3",
+   "bytes": 32200000
+  },
+  {
+   "id": "t146",
+   "title": "من سورة الأعراف",
+   "surahs": [
+    7
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1984",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1780,
+   "file": "shaaban-elsayad-t146.mp3",
+   "bytes": 28500000
+  },
+  {
+   "id": "t147",
+   "title": "من سورة الأعراف",
+   "surahs": [
+    7
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1983",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1940,
+   "file": "shaaban-elsayad-t147.mp3",
+   "bytes": 31100000
+  },
+  {
+   "id": "t148",
+   "title": "من سورة الأعراف",
+   "surahs": [
+    7
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1986",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1686,
+   "file": "shaaban-elsayad-t148.mp3",
+   "bytes": 27000000
+  },
+  {
+   "id": "t149",
+   "title": "من سورة الأعراف",
+   "surahs": [
+    7
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1985",
+   "type": "fajr",
+   "note": null,
+   "seconds": 2040,
+   "file": "shaaban-elsayad-t149.mp3",
+   "bytes": 32700000
+  },
+  {
+   "id": "t150",
+   "title": "من سورة القصص",
+   "surahs": [
+    28
+   ],
+   "place": "مسجد المرسي أبو العباس بالإسكندرية",
+   "year": "1977",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1602,
+   "file": "shaaban-elsayad-t150.mp3",
+   "bytes": 38500000
+  },
+  {
+   "id": "t151",
+   "title": "من سورة يونس",
+   "surahs": [
+    10
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "jumaa",
+   "note": null,
+   "seconds": 1812,
+   "file": "shaaban-elsayad-t151.mp3",
+   "bytes": 29000000
+  },
+  {
+   "id": "t152",
+   "title": "من سورتي الواقعة والحديد",
+   "surahs": [
+    56,
+    57
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1980",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1779,
+   "file": "shaaban-elsayad-t152.mp3",
+   "bytes": 42700000
+  },
+  {
+   "id": "t153",
+   "title": "من سورتي المنافقون والتغابن",
+   "surahs": [
+    63,
+    64
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1981",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1823,
+   "file": "shaaban-elsayad-t153.mp3",
+   "bytes": 43800000
+  },
+  {
+   "id": "t154",
+   "title": "من سور الواقعة والحديد والتغابن",
+   "surahs": [
+    56,
+    57,
+    64
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 0,
+   "file": "shaaban-elsayad-t154.mp3",
+   "bytes": 39000000
+  },
+  {
+   "id": "t155",
+   "title": "من سورة الأنبياء",
+   "surahs": [
+    21
+   ],
+   "place": null,
+   "year": "1981",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1750,
+   "file": "shaaban-elsayad-t155.mp3",
+   "bytes": 28000000
+  },
+  {
+   "id": "t156",
+   "title": "من سورتي الشورى والزخرف",
+   "surahs": [
+    42,
+    43
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1744,
+   "file": "shaaban-elsayad-t156.mp3",
+   "bytes": 27900000
+  },
+  {
+   "id": "t157",
+   "title": "من سور القمر والرحمن والحشر والنازعات",
+   "surahs": [
+    54,
+    55,
+    59,
+    79
+   ],
+   "place": "سلامون",
+   "year": "1971",
+   "type": "azaa",
+   "note": null,
+   "seconds": 2645,
+   "file": "shaaban-elsayad-t157.mp3",
+   "bytes": 10500000
+  },
+  {
+   "id": "t159",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 143,
+   "file": "shaaban-elsayad-t159.mp3",
+   "bytes": 2300000
+  },
+  {
+   "id": "t160",
+   "title": "من سورة النساء",
+   "surahs": [
+    4
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1830,
+   "file": "shaaban-elsayad-t160.mp3",
+   "bytes": 29300000
+  },
+  {
+   "id": "t161",
+   "title": "من سورة الرعد",
+   "surahs": [
+    13
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": null,
+   "note": null,
+   "seconds": 1779,
+   "file": "shaaban-elsayad-t161.mp3",
+   "bytes": 28600000
+  },
+  {
+   "id": "t162",
+   "title": "من سورة مريم",
+   "surahs": [
+    19
+   ],
+   "place": "كفر العمار",
+   "year": "1976",
+   "type": null,
+   "note": null,
+   "seconds": 1552,
+   "file": "shaaban-elsayad-t162.mp3",
+   "bytes": 9500000
+  },
+  {
+   "id": "t163",
+   "title": "من سورة فاطر",
+   "surahs": [
+    35
+   ],
+   "place": null,
+   "year": "1974",
+   "type": "studio",
+   "note": null,
+   "seconds": 2441,
+   "file": "shaaban-elsayad-t163.mp3",
+   "bytes": 39000000
+  },
+  {
+   "id": "t164",
+   "title": "من سورة فاطر",
+   "surahs": [
+    35
+   ],
+   "place": null,
+   "year": "1974",
+   "type": "studio",
+   "note": null,
+   "seconds": 1702,
+   "file": "shaaban-elsayad-t164.mp3",
+   "bytes": 27200000
+  },
+  {
+   "id": "t165",
+   "title": "من سورة الشورى",
+   "surahs": [
+    42
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": null,
+   "note": null,
+   "seconds": 1764,
+   "file": "shaaban-elsayad-t165.mp3",
+   "bytes": 28200000
+  },
+  {
+   "id": "t166",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": null,
+   "year": "الثمانينات",
+   "type": "studio",
+   "note": null,
+   "seconds": 1755,
+   "file": "shaaban-elsayad-t166.mp3",
+   "bytes": 7000000
+  },
+  {
+   "id": "t167",
+   "title": "من سورتي الفرقان والنازعات",
+   "surahs": [
+    25,
+    79
+   ],
+   "place": "سلامون",
+   "year": "1974",
+   "type": "hafla",
+   "note": null,
+   "seconds": 3605,
+   "file": "shaaban-elsayad-t167.mp3",
+   "bytes": 115400000
+  },
+  {
+   "id": "t168",
+   "title": "من سورتي الحج والمؤمنون",
+   "surahs": [
+    22,
+    23
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": "studio",
+   "note": null,
+   "seconds": 1743,
+   "file": "shaaban-elsayad-t168.mp3",
+   "bytes": 27900000
+  },
+  {
+   "id": "t169",
+   "title": "من سورة يوسف",
+   "surahs": [
+    12
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": "studio",
+   "note": null,
+   "seconds": 1798,
+   "file": "shaaban-elsayad-t169.mp3",
+   "bytes": 28800000
+  },
+  {
+   "id": "t170",
+   "title": "من سورة يوسف",
+   "surahs": [
+    12
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": "studio",
+   "note": null,
+   "seconds": 1799,
+   "file": "shaaban-elsayad-t170.mp3",
+   "bytes": 28900000
+  },
+  {
+   "id": "t172",
+   "title": "من سور آل عمران والحشر والنازعات",
+   "surahs": [
+    3,
+    59,
+    79
+   ],
+   "place": "بلقاس - الدقهلية",
+   "year": "1977",
+   "type": "hafla",
+   "note": null,
+   "seconds": 2104,
+   "file": "shaaban-elsayad-t172.mp3",
+   "bytes": 16800000
+  },
+  {
+   "id": "t173",
+   "title": "من سور البروج والطارق والبلد",
+   "surahs": [
+    85,
+    86,
+    90
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1979",
+   "type": "fajr",
+   "note": "وفيها: «منها خلقناكم»",
+   "seconds": 997,
+   "file": "shaaban-elsayad-t173.mp3",
+   "bytes": 16000000
+  },
+  {
+   "id": "t174",
+   "title": "من سورتي النجم والقمر",
+   "surahs": [
+    53,
+    54
+   ],
+   "place": "نوب طريف",
+   "year": "1975",
+   "type": null,
+   "note": null,
+   "seconds": 2713,
+   "file": "shaaban-elsayad-t174.mp3",
+   "bytes": 10800000
+  },
+  {
+   "id": "t175",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": null,
+   "year": "1985",
+   "type": "fajr",
+   "note": null,
+   "seconds": 3575,
+   "file": "shaaban-elsayad-t175.mp3",
+   "bytes": 14300000
+  },
+  {
+   "id": "t176",
+   "title": "من سورة يوسف",
+   "surahs": [
+    12
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1646,
+   "file": "shaaban-elsayad-t176.mp3",
+   "bytes": 26400000
+  },
+  {
+   "id": "t177",
+   "title": "من سورتي الكهف ومريم",
+   "surahs": [
+    18,
+    19
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": null,
+   "type": "mosque",
+   "note": null,
+   "seconds": 2575,
+   "file": "shaaban-elsayad-t177.mp3",
+   "bytes": 61800000
+  },
+  {
+   "id": "t178",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1570,
+   "file": "shaaban-elsayad-t178.mp3",
+   "bytes": 37700000
+  },
+  {
+   "id": "t180",
+   "title": "من سورة الأحزاب",
+   "surahs": [
+    33
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1978",
+   "type": "fajr",
+   "note": null,
+   "seconds": 2127,
+   "file": "shaaban-elsayad-t180.mp3",
+   "bytes": 34200000
+  },
+  {
+   "id": "t181",
+   "title": "من سورتي المائدة والنازعات",
+   "surahs": [
+    5,
+    79
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": "1980",
+   "type": "mosque",
+   "note": null,
+   "seconds": 2329,
+   "file": "shaaban-elsayad-t181.mp3",
+   "bytes": 37400000
+  },
+  {
+   "id": "t182",
+   "title": "من سورة النور",
+   "surahs": [
+    24
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": "النسخة الأصلية",
+   "seconds": 1752,
+   "file": "shaaban-elsayad-t182.mp3",
+   "bytes": 28100000
+  },
+  {
+   "id": "t183",
+   "title": "من سورة الفرقان",
+   "surahs": [
+    25
+   ],
+   "place": "سرادق قصر عابدين",
+   "year": "1981",
+   "type": "mosque",
+   "note": null,
+   "seconds": 2578,
+   "file": "shaaban-elsayad-t183.mp3",
+   "bytes": 61900000
+  },
+  {
+   "id": "t186",
+   "title": "من سورة المزمل",
+   "surahs": [
+    73
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 498,
+   "file": "shaaban-elsayad-t186.mp3",
+   "bytes": 15900000
+  },
+  {
+   "id": "t187",
+   "title": "من سورتي الجن والمزمل",
+   "surahs": [
+    72,
+    73
+   ],
+   "place": null,
+   "year": "1985",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1606,
+   "file": "shaaban-elsayad-t187.mp3",
+   "bytes": 25700000
+  },
+  {
+   "id": "t188",
+   "title": "من سور الطلاق والتحريم والملك",
+   "surahs": [
+    65,
+    66,
+    67
+   ],
+   "place": null,
+   "year": "السبعينات",
+   "type": null,
+   "note": null,
+   "seconds": 1737,
+   "file": "shaaban-elsayad-t188.mp3",
+   "bytes": 27800000
+  },
+  {
+   "id": "t189",
+   "title": "من سورتي المجادلة والحشر",
+   "surahs": [
+    58,
+    59
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1977",
+   "type": "fajr",
+   "note": null,
+   "seconds": 2682,
+   "file": "shaaban-elsayad-t189.mp3",
+   "bytes": 42900000
+  },
+  {
+   "id": "t190",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": "1979",
+   "type": "azaa",
+   "note": null,
+   "seconds": 4633,
+   "file": "shaaban-elsayad-t190.mp3",
+   "bytes": 9300000
+  },
+  {
+   "id": "t191",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": "فوه - كفر الشيخ",
+   "year": "1975",
+   "type": "hafla",
+   "note": null,
+   "seconds": 2750,
+   "file": "shaaban-elsayad-t191.mp3",
+   "bytes": 44000000
+  },
+  {
+   "id": "t192",
+   "title": "من سورة طه",
+   "surahs": [
+    20
+   ],
+   "place": null,
+   "year": "1977",
+   "type": "azaa",
+   "note": null,
+   "seconds": 8912,
+   "file": "shaaban-elsayad-t192.mp3",
+   "bytes": 35700000
+  },
+  {
+   "id": "t193",
+   "title": "من سورتي النجم والقمر",
+   "surahs": [
+    53,
+    54
+   ],
+   "place": "نوب طريف",
+   "year": "1975",
+   "type": "azaa",
+   "note": null,
+   "seconds": 5403,
+   "file": "shaaban-elsayad-t193.mp3",
+   "bytes": 13600000
+  },
+  {
+   "id": "t194",
+   "title": "من سورتي الإسراء والعلق",
+   "surahs": [
+    17,
+    96
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1977",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1762,
+   "file": "shaaban-elsayad-t194.mp3",
+   "bytes": 7200000
+  },
+  {
+   "id": "t196",
+   "title": "من سورة آل عمران",
+   "surahs": [
+    3
+   ],
+   "place": "مسجد السيدة زينب",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 3559,
+   "file": "shaaban-elsayad-t196.mp3",
+   "bytes": 14200000
+  },
+  {
+   "id": "t197",
+   "title": "من سورة المؤمنون",
+   "surahs": [
+    23
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1982",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1769,
+   "file": "shaaban-elsayad-t197.mp3",
+   "bytes": 28300000
+  },
+  {
+   "id": "t202",
+   "title": "من سورة الشمس",
+   "surahs": [
+    91
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1977",
+   "type": "fajr",
+   "note": null,
+   "seconds": 449,
+   "file": "shaaban-elsayad-t202.mp3",
+   "bytes": 10800000
+  },
+  {
+   "id": "t203",
+   "title": "قصار السور من سورة الأعلى إلى سورة الليل",
+   "surahs": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 3269,
+   "file": "shaaban-elsayad-t203.mp3",
+   "bytes": 6700000
+  },
+  {
+   "id": "t204",
+   "title": "قصار السور من سورة الضحى إلى سورة الفيل",
+   "surahs": [
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 3495,
+   "file": "shaaban-elsayad-t204.mp3",
+   "bytes": 7100000
+  },
+  {
+   "id": "t205",
+   "title": "قصار السور من سورة البلد إلى سورة الشرح",
+   "surahs": [
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "place": "مسجد التلفزيون",
+   "year": "الثمانينات",
+   "type": "jumaa",
+   "note": null,
+   "seconds": 1842,
+   "file": "shaaban-elsayad-t205.mp3",
+   "bytes": 29500000
+  },
+  {
+   "id": "t206",
+   "title": "قصار السور من سورة القارعة إلى سورة الناس",
+   "surahs": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "الثمانينات",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1787,
+   "file": "shaaban-elsayad-t206.mp3",
+   "bytes": 28600000
+  },
+  {
+   "id": "t207",
+   "title": "من سور الزخرف والدخان والضحى والشرح",
+   "surahs": [
+    43,
+    44,
+    93,
+    94
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "الثمانينات",
+   "type": "hafla",
+   "note": null,
+   "seconds": 1628,
+   "file": "shaaban-elsayad-t207.mp3",
+   "bytes": 39100000
+  },
+  {
+   "id": "t208",
+   "title": "من سورة هود",
+   "surahs": [
+    11
+   ],
+   "place": null,
+   "year": null,
+   "type": "studio",
+   "note": null,
+   "seconds": 1693,
+   "file": "shaaban-elsayad-t208.mp3",
+   "bytes": 6900000
+  },
+  {
+   "id": "t209",
+   "title": "من سورتي الفرقان والشعراء",
+   "surahs": [
+    25,
+    26
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1752,
+   "file": "shaaban-elsayad-t209.mp3",
+   "bytes": 28100000
+  },
+  {
+   "id": "t210",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1983",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1671,
+   "file": "shaaban-elsayad-t210.m4a",
+   "bytes": 27100000
+  },
+  {
+   "id": "t211",
+   "title": "من سورتي الفرقان والنازعات",
+   "surahs": [
+    25,
+    79
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2524,
+   "file": "shaaban-elsayad-t211.mp3",
+   "bytes": 60600000
+  },
+  {
+   "id": "t212",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "mosque",
+   "note": null,
+   "seconds": 1747,
+   "file": "shaaban-elsayad-t212.mp3",
+   "bytes": 28000000
+  },
+  {
+   "id": "t213",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1977",
+   "type": "jumaa",
+   "note": "وفيها: «ولقد كرمنا بنى آدم»",
+   "seconds": 1723,
+   "file": "shaaban-elsayad-t213.mp3",
+   "bytes": 27500000
+  },
+  {
+   "id": "t214",
+   "title": "من سورة سبأ",
+   "surahs": [
+    34
+   ],
+   "place": "مسجد أبو حلاوة بالدقهلية",
+   "year": "1975",
+   "type": "hafla",
+   "note": null,
+   "seconds": 1695,
+   "file": "shaaban-elsayad-t214.mp3",
+   "bytes": 27100000
+  },
+  {
+   "id": "t215",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": "1975",
+   "type": "studio",
+   "note": null,
+   "seconds": 1775,
+   "file": "shaaban-elsayad-t215.mp3",
+   "bytes": 28400000
+  },
+  {
+   "id": "t216",
+   "title": "من سورة الرعد",
+   "surahs": [
+    13
+   ],
+   "place": null,
+   "year": "1975",
+   "type": "studio",
+   "note": null,
+   "seconds": 1760,
+   "file": "shaaban-elsayad-t216.mp3",
+   "bytes": 28200000
+  },
+  {
+   "id": "t217",
+   "title": "من سورة الإسراء",
+   "surahs": [
+    17
+   ],
+   "place": null,
+   "year": "1975",
+   "type": "studio",
+   "note": null,
+   "seconds": 1761,
+   "file": "shaaban-elsayad-t217.mp3",
+   "bytes": 28200000
+  },
+  {
+   "id": "t218",
+   "title": "من سورتي المعارج ونوح",
+   "surahs": [
+    70,
+    71
+   ],
+   "place": "مسجد إبراهيم الدسوقي",
+   "year": "1976",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1933,
+   "file": "shaaban-elsayad-t218.mp3",
+   "bytes": 30900000
+  },
+  {
+   "id": "t219",
+   "title": "من سور القلم والحاقة والمعارج",
+   "surahs": [
+    68,
+    69,
+    70
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1975",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1775,
+   "file": "shaaban-elsayad-t219.mp3",
+   "bytes": 28400000
+  },
+  {
+   "id": "t220",
+   "title": "من سورة الكهف",
+   "surahs": [
+    18
+   ],
+   "place": "مسجد سيدي عبد الوهاب الشعراني",
+   "year": "1979",
+   "type": "jumaa",
+   "note": null,
+   "seconds": 1678,
+   "file": "shaaban-elsayad-t220.mp3",
+   "bytes": 40300000
+  },
+  {
+   "id": "t221",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "برج العرب - الإسكندرية",
+   "year": "1985",
+   "type": "eid",
+   "note": null,
+   "seconds": 1794,
+   "file": "shaaban-elsayad-t221.mp3",
+   "bytes": 71800000
+  },
+  {
+   "id": "t222",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "الثمانينات",
+   "type": "hafla",
+   "note": null,
+   "seconds": 1347,
+   "file": "shaaban-elsayad-t222.mp3",
+   "bytes": 21600000
+  },
+  {
+   "id": "t223",
+   "title": "من سورة البقرة",
+   "surahs": [
+    2
+   ],
+   "place": "مسجد القنطرة شرق",
+   "year": "1979",
+   "type": "eid",
+   "note": null,
+   "seconds": 2245,
+   "file": "shaaban-elsayad-t223.mp3",
+   "bytes": 71900000
+  },
+  {
+   "id": "t224",
+   "title": "من سورة الأنفال",
+   "surahs": [
+    8
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": null,
+   "seconds": 1755,
+   "file": "shaaban-elsayad-t224.mp3",
+   "bytes": 28100000
+  },
+  {
+   "id": "t242",
+   "title": "من سورة الفرقان",
+   "surahs": [
+    25
+   ],
+   "place": "مسجد الروبي بالفيوم",
+   "year": "1982",
+   "type": "hafla",
+   "note": null,
+   "seconds": 2269,
+   "file": "shaaban-elsayad-t242.mp3",
+   "bytes": 9100000
+  },
+  {
+   "id": "t243",
+   "title": "من سورة الكهف",
+   "surahs": [
+    18
+   ],
+   "place": "مسجد الإمام الحسين",
+   "year": "1979",
+   "type": "fajr",
+   "note": "وفيها: «المال والبنون زينة الحياة الدنيا»",
+   "seconds": 1855,
+   "file": "shaaban-elsayad-t243.mp3",
+   "bytes": 29700000
+  }
+ ]
+}
