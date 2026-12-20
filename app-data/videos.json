@@ -3,6 +3,16 @@
   "baseUrl": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/",
   "videos": [
     {
+      "id": "fi-buyut-allah-1",
+      "title": "برنامج «في بيوت الله» من مسجد الشيخ صالح الجعفري",
+      "subtitle": "سورة يونس وسورة الفلق، الثمانينات، 21 دقيقة",
+      "category": "program",
+      "file": "shaaban-elsayad-fi-buyut-allah-1.mp4",
+      "bytes": 86433489,
+      "seconds": 1287,
+      "thumbnail": "shaaban-elsayad-fi-buyut-allah-1.jpg"
+    },
+    {
       "id": "YT-016",
       "recording": "YT-016",
       "file": "shaaban-elsayad-yt016.mp4",
