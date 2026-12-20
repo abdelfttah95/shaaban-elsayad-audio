@@ -1,0 +1,5542 @@
+{
+  "source": "قناة محبي الشيخ على يوتيوب، بالصوت فقط وبإذن صاحبها",
+  "baseUrl": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/",
+  "tracks": [
+    {
+      "id": "YT-001",
+      "title": "الفاتحة والبقرة جمعة من الاسكندرية",
+      "surahs": [
+        1,
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1475,
+      "file": "shaaban-elsayad-yt001.mp3",
+      "bytes": 17695907
+    },
+    {
+      "id": "YT-003",
+      "title": "مقطع رائع من سورة البقرة",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 492,
+      "file": "shaaban-elsayad-yt003.mp3",
+      "bytes": 5900743
+    },
+    {
+      "id": "YT-005",
+      "title": "البقرة( تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَى بَعْضٍ) من ابو حلاوة",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1180,
+      "file": "shaaban-elsayad-yt005.mp3",
+      "bytes": 14161066
+    },
+    {
+      "id": "YT-006",
+      "title": "البقرة {يَسْأَلُونَكَ عَنِ الأهِلَّةِ } من رحاب مسجد الحسين",
+      "surahs": [
+        2
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1506,
+      "file": "shaaban-elsayad-yt006.mp3",
+      "bytes": 18068429
+    },
+    {
+      "id": "YT-007",
+      "title": "البقره{وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ} جمعه من مسجد القعقاع بن عمرو",
+      "surahs": [
+        2
+      ],
+      "place": "مسجد القعقاع بن عمرو",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1691,
+      "file": "shaaban-elsayad-yt007.mp3",
+      "bytes": 20289085
+    },
+    {
+      "id": "YT-008",
+      "title": "سورة البقرة (وَإِن تُبْتُمْ فَلَكُمْ رُءُوسُ أَمْوَالِكُمْ )",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 747,
+      "file": "shaaban-elsayad-yt008.mp3",
+      "bytes": 8960050
+    },
+    {
+      "id": "YT-009",
+      "title": "البقره {إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَآئِرِ اللّهِ} فجر",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1932,
+      "file": "shaaban-elsayad-yt009.mp3",
+      "bytes": 23189898
+    },
+    {
+      "id": "YT-011",
+      "title": "البقرة {لَّيْسَ عَلَيْكَ هُدَاهُمْ} فجر مع التلاوة القصيرة من قصارالسور",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2038,
+      "file": "shaaban-elsayad-yt011.mp3",
+      "bytes": 24460806
+    },
+    {
+      "id": "YT-012",
+      "title": "البقرة {يَا أَيُّهَا الَّذِينَ آمَنُواْ كُتِبَ عَلَيْكُمُ الصِّيَامُ} مع الاذان",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2041,
+      "file": "shaaban-elsayad-yt012.mp3",
+      "bytes": 24495382
+    },
+    {
+      "id": "YT-013",
+      "title": "البقرة {أَتَأْمُرُونَ النَّاسَ بِالْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ} فجر",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1469,
+      "file": "shaaban-elsayad-yt013.mp3",
+      "bytes": 17632730
+    },
+    {
+      "id": "YT-014",
+      "title": "البقره (لَيْسَ الْبِرَّ أَنْ تُوَلُّوا وُجُوهَكُمْ) الوجه الاول",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1434,
+      "file": "shaaban-elsayad-yt014.mp3",
+      "bytes": 17208983
+    },
+    {
+      "id": "YT-015",
+      "title": "البقره (يَسْأَلُونَكَ عَنْ الأَهِلَّةِ) الوجه التانى",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1564,
+      "file": "shaaban-elsayad-yt015.mp3",
+      "bytes": 18767043
+    },
+    {
+      "id": "YT-017",
+      "title": "البقره {يَسْأَلُونَكَ عَنِ الْخَمْرِ وَالْمَيْسِرِ} فجر",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1694,
+      "file": "shaaban-elsayad-yt017.mp3",
+      "bytes": 20330419
+    },
+    {
+      "id": "YT-018",
+      "title": "البقرة {وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ} مرتل",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "murattal",
+      "note": null,
+      "seconds": 1237,
+      "file": "shaaban-elsayad-yt018.mp3",
+      "bytes": 14843499
+    },
+    {
+      "id": "YT-019",
+      "title": "البقرة {وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ} مرتل",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "murattal",
+      "note": null,
+      "seconds": 1218,
+      "file": "shaaban-elsayad-yt019.mp3",
+      "bytes": 14616518
+    },
+    {
+      "id": "YT-020",
+      "title": "البقرة {يَا أَيُّهَا الَّذِينَ آمَنُواْ كُتِبَ عَلَيْكُمُ الصِّيَامُ} فجر",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1549,
+      "file": "shaaban-elsayad-yt020.mp3",
+      "bytes": 18588825
+    },
+    {
+      "id": "YT-025",
+      "title": "سلسه تلاوات الفجر :الحلقه الثالثه من سوره البقره {44-60}فجر من الحسين عام 89",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1783,
+      "file": "shaaban-elsayad-yt025.mp3",
+      "bytes": 21400953
+    },
+    {
+      "id": "YT-026",
+      "title": "مقطع من سوره البقره",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 336,
+      "file": "shaaban-elsayad-yt026.mp3",
+      "bytes": 4028385
+    },
+    {
+      "id": "YT-027",
+      "title": "البقره مقطع",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 315,
+      "file": "shaaban-elsayad-yt027.mp3",
+      "bytes": 3778840
+    },
+    {
+      "id": "YT-028",
+      "title": "آيات الحج من سورة البقرة عام 1979",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": "1979",
+      "type": null,
+      "note": null,
+      "seconds": 611,
+      "file": "shaaban-elsayad-yt028.mp3",
+      "bytes": 7331141
+    },
+    {
+      "id": "YT-031",
+      "title": "المجموعة الثالثة : حلقة (9) من سورة البقرة فى احتفال الاذاعة باستقبال عيد الاضحى",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 629,
+      "file": "shaaban-elsayad-yt031.mp3",
+      "bytes": 7552338
+    },
+    {
+      "id": "YT-032",
+      "title": "«ويسئلونك عن المحيض» مقطع رائع من سورة البقرة عام 1982",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": "1982",
+      "type": null,
+      "note": null,
+      "seconds": 1080,
+      "file": "shaaban-elsayad-yt032.mp3",
+      "bytes": 12962623
+    },
+    {
+      "id": "YT-033",
+      "title": "البقرة {كُتِبَ عَلَيْكُمُ الْقِتَالُ وَهُوَ كُرْهٌ لَّكُمْ} تلاوة قصيره فجر",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 318,
+      "file": "shaaban-elsayad-yt033.mp3",
+      "bytes": 3819863
+    },
+    {
+      "id": "YT-034",
+      "title": "«ياأيها الذين آمنوا استعينوا بالصبر والصلاة» مقطع رائع من سورة البقرة",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 314,
+      "file": "shaaban-elsayad-yt034.mp3",
+      "bytes": 3769440
+    },
+    {
+      "id": "YT-036",
+      "title": "البقرة {مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ}",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 337,
+      "file": "shaaban-elsayad-yt036.mp3",
+      "bytes": 4043895
+    },
+    {
+      "id": "YT-037",
+      "title": "مقطع رائع لأيات الصوم من سورة البقرة عام 1992",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": "1992",
+      "type": null,
+      "note": null,
+      "seconds": 931,
+      "file": "shaaban-elsayad-yt037.mp3",
+      "bytes": 11167537
+    },
+    {
+      "id": "YT-038",
+      "title": "البقرة والنازعات والتكوير والكوثر",
+      "surahs": [
+        2,
+        79,
+        81,
+        108
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2063,
+      "file": "shaaban-elsayad-yt038.mp3",
+      "bytes": 24752491
+    },
+    {
+      "id": "YT-039",
+      "title": "البقرة والضحى فى احتفال الاذاعة بليلة النصف من شعبان من الحسين عام 78",
+      "surahs": [
+        2,
+        93
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 1679,
+      "file": "shaaban-elsayad-yt039.mp3",
+      "bytes": 20154897
+    },
+    {
+      "id": "YT-040",
+      "title": "آخر البقرة والنصر",
+      "surahs": [
+        2,
+        110
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 741,
+      "file": "shaaban-elsayad-yt040.mp3",
+      "bytes": 8888715
+    },
+    {
+      "id": "YT-044",
+      "title": "مقطع رائع من سورة ال عمران",
+      "surahs": [
+        3
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 69,
+      "file": "shaaban-elsayad-yt044.mp3",
+      "bytes": 826611
+    },
+    {
+      "id": "YT-046",
+      "title": "آل عمران {قُلْ إِنَّ الأَمْرَ كُلَّهُ لِلَّهِ } من المسجد الكبير بالكويت",
+      "surahs": [
+        3
+      ],
+      "place": "المسجد الكبير بالكويت",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1587,
+      "file": "shaaban-elsayad-yt046.mp3",
+      "bytes": 19045222
+    },
+    {
+      "id": "YT-047",
+      "title": "ال عمران {قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ} من سرادق عابدين",
+      "surahs": [
+        3
+      ],
+      "place": "سرادق عابدين",
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 2011,
+      "file": "shaaban-elsayad-yt047.mp3",
+      "bytes": 24137670
+    },
+    {
+      "id": "YT-053",
+      "title": "آل عمران {إِذْ تُصْعِدُونَ وَلَا تَلْوُونَ عَلَىٰ أَحَدٍ}",
+      "surahs": [
+        3
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1700,
+      "file": "shaaban-elsayad-yt053.mp3",
+      "bytes": 20401420
+    },
+    {
+      "id": "YT-055",
+      "title": "آل عمران {قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ }",
+      "surahs": [
+        3
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2468,
+      "file": "shaaban-elsayad-yt055.mp3",
+      "bytes": 29615114
+    },
+    {
+      "id": "YT-056",
+      "title": "آل عمران {قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ } من ايران عام 1991",
+      "surahs": [
+        3
+      ],
+      "place": "إيران",
+      "year": "1991",
+      "type": null,
+      "note": null,
+      "seconds": 1825,
+      "file": "shaaban-elsayad-yt056.mp3",
+      "bytes": 21906825
+    },
+    {
+      "id": "YT-057",
+      "title": "آل عمران { إِنَّ اللَّهَ اصْطَفَى آدَمَ وَنُوحًا } مرتل",
+      "surahs": [
+        3
+      ],
+      "place": null,
+      "year": null,
+      "type": "murattal",
+      "note": null,
+      "seconds": 1332,
+      "file": "shaaban-elsayad-yt057.mp3",
+      "bytes": 15980400
+    },
+    {
+      "id": "YT-058",
+      "title": "مقطع رائع من سورتى ال عمران والحشر من مسجد الحسين",
+      "surahs": [
+        3,
+        59
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 602,
+      "file": "shaaban-elsayad-yt058.mp3",
+      "bytes": 7227996
+    },
+    {
+      "id": "YT-059",
+      "title": "ال عمران والحشر والطارق والبلد",
+      "surahs": [
+        3,
+        59,
+        86,
+        90
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2508,
+      "file": "shaaban-elsayad-yt059.mp3",
+      "bytes": 30092749
+    },
+    {
+      "id": "YT-060",
+      "title": "مقطع رائع من سورتى ال عمران والحشر",
+      "surahs": [
+        3,
+        59
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 846,
+      "file": "shaaban-elsayad-yt060.mp3",
+      "bytes": 10148265
+    },
+    {
+      "id": "YT-061",
+      "title": "ال عمران (لَتُبْلَوُنَّ فِي أَمْوَالِكُمْ وَأَنْفُسِكُمْ) والحشر( فجر)",
+      "surahs": [
+        3,
+        59
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1881,
+      "file": "shaaban-elsayad-yt061.mp3",
+      "bytes": 22570372
+    },
+    {
+      "id": "YT-062",
+      "title": "ال عمران والنازعات (صلاه جمعه ) من مسجد الخازندار",
+      "surahs": [
+        3,
+        79
+      ],
+      "place": "مسجد الخازندار",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1407,
+      "file": "shaaban-elsayad-yt062.mp3",
+      "bytes": 16889764
+    },
+    {
+      "id": "YT-063",
+      "title": "ال عمران والعلق من مسجد زوين بمنوف",
+      "surahs": [
+        3,
+        96
+      ],
+      "place": "مسجد زوين بمنوف",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1253,
+      "file": "shaaban-elsayad-yt063.mp3",
+      "bytes": 15037761
+    },
+    {
+      "id": "YT-064",
+      "title": "«هنالك دعا زكريا ربه» مقطع رائع من سورتى أل عمران والعلق",
+      "surahs": [
+        3,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 535,
+      "file": "shaaban-elsayad-yt064.mp3",
+      "bytes": 6425063
+    },
+    {
+      "id": "YT-065",
+      "title": "سورة النساء (مَّا أَصَابَكَ مِنْ حَسَنَةٍ فَمِنَ اللّهِ)",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1589,
+      "file": "shaaban-elsayad-yt065.mp3",
+      "bytes": 19067451
+    },
+    {
+      "id": "YT-067",
+      "title": "مقطع رائع من سورة النساء",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 305,
+      "file": "shaaban-elsayad-yt067.mp3",
+      "bytes": 3657236
+    },
+    {
+      "id": "YT-068",
+      "title": "النساء (يَا أَيُّهَا النَّاسُ اتَّقُواْ رَبَّكُم)",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1590,
+      "file": "shaaban-elsayad-yt068.mp3",
+      "bytes": 19084670
+    },
+    {
+      "id": "YT-069",
+      "title": "النساء (فَإِذَا قَضَيْتُمُ الصَّلاَةَ فَاذْكُرُواْ اللّهَ)",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1593,
+      "file": "shaaban-elsayad-yt069.mp3",
+      "bytes": 19121060
+    },
+    {
+      "id": "YT-070",
+      "title": "النساء فجر{إِنَّا أَوْحَيْنَا إِلَيْكَ كَمَا أَوْحَيْنَا إِلَى نُوحٍ}",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1524,
+      "file": "shaaban-elsayad-yt070.mp3",
+      "bytes": 18294774
+    },
+    {
+      "id": "YT-071",
+      "title": "مقطع رائع من سورة النساء",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 348,
+      "file": "shaaban-elsayad-yt071.mp3",
+      "bytes": 4173207
+    },
+    {
+      "id": "YT-073",
+      "title": "النساء امسيه فى ذكرى القارئ الشيخ محمد السعودى من رحاب مسجد الحسين",
+      "surahs": [
+        4
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 2401,
+      "file": "shaaban-elsayad-yt073.mp3",
+      "bytes": 28813232
+    },
+    {
+      "id": "YT-074",
+      "title": "مقطع فى قمة الابداع من سورة النساء",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 835,
+      "file": "shaaban-elsayad-yt074.mp3",
+      "bytes": 10021306
+    },
+    {
+      "id": "YT-076",
+      "title": "النساء { قُلْ مَتَاعُ الدَّنْيَا قَلِيلٌ} من سلامون",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1840,
+      "file": "shaaban-elsayad-yt076.mp3",
+      "bytes": 22075806
+    },
+    {
+      "id": "YT-077",
+      "title": "النساء {مَّنْ يُطِعِ الرَّسُولَ } قران جمعة من مسجد الجمال - سرس الليان عام 76",
+      "surahs": [
+        4
+      ],
+      "place": "مسجد الجمال - سرس الليان",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1706,
+      "file": "shaaban-elsayad-yt077.mp3",
+      "bytes": 20470572
+    },
+    {
+      "id": "YT-078",
+      "title": "النساء {لَا خَيْرَ فِي كَثِيرٍ مِنْ نَجْوَاهُمْ} فجر من مسجد السيده زينب",
+      "surahs": [
+        4
+      ],
+      "place": "مسجد السيده زينب",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1765,
+      "file": "shaaban-elsayad-yt078.mp3",
+      "bytes": 21185094
+    },
+    {
+      "id": "YT-079",
+      "title": "النساء {فَكَيْفَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ} فجر",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1960,
+      "file": "shaaban-elsayad-yt079.mp3",
+      "bytes": 23516145
+    },
+    {
+      "id": "YT-081",
+      "title": "النساء ﴿ إِنَّا أَنْزَلْنَا إِلَيْكَ الْكِتَابَ} من إيران عام 1991",
+      "surahs": [
+        4
+      ],
+      "place": "إيران",
+      "year": "1991",
+      "type": null,
+      "note": null,
+      "seconds": 1283,
+      "file": "shaaban-elsayad-yt081.mp3",
+      "bytes": 15401486
+    },
+    {
+      "id": "YT-084",
+      "title": "وإذا حييتم بتحية فحيوا مقطع رائع من سورة النساء عام 1976",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": "1976",
+      "type": null,
+      "note": null,
+      "seconds": 545,
+      "file": "shaaban-elsayad-yt084.mp3",
+      "bytes": 6542778
+    },
+    {
+      "id": "YT-085",
+      "title": "المجموعة الثالثة : حلقة (16) من سورة النساء عزاء من كوم الضبع",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": "azaa",
+      "note": null,
+      "seconds": 2045,
+      "file": "shaaban-elsayad-yt085.mp3",
+      "bytes": 24537101
+    },
+    {
+      "id": "YT-086",
+      "title": "النساء { يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ } مرتل",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": "murattal",
+      "note": null,
+      "seconds": 1228,
+      "file": "shaaban-elsayad-yt086.mp3",
+      "bytes": 14734085
+    },
+    {
+      "id": "YT-087",
+      "title": "النساء {وَمَنْ يُهَاجِرْ فِي سَبِيلِ اللَّهِ } فجر من مسجد الحسين عام 1986",
+      "surahs": [
+        4
+      ],
+      "place": "مسجد الحسين",
+      "year": "1986",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1818,
+      "file": "shaaban-elsayad-yt087.mp3",
+      "bytes": 21820688
+    },
+    {
+      "id": "YT-088",
+      "title": "النساء{وَإِنِ امْرَأَةٌ خَافَتْ مِن بَعْلِهَا نُشُوزًا }والمائدة مرتل",
+      "surahs": [
+        4,
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": "murattal",
+      "note": null,
+      "seconds": 1169,
+      "file": "shaaban-elsayad-yt088.mp3",
+      "bytes": 14025948
+    },
+    {
+      "id": "YT-091",
+      "title": "مقطع رائع من سورتى النساء والمائدة عام 1976",
+      "surahs": [
+        4,
+        5
+      ],
+      "place": null,
+      "year": "1976",
+      "type": null,
+      "note": null,
+      "seconds": 865,
+      "file": "shaaban-elsayad-yt091.mp3",
+      "bytes": 10382158
+    },
+    {
+      "id": "YT-092",
+      "title": "النساء والمائدة فجر من مسجد عبد الله الشبراوى بحى الشرابية عام 76",
+      "surahs": [
+        4,
+        5
+      ],
+      "place": "مسجد عبد الله الشبراوى بحى الشرابية",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1459,
+      "file": "shaaban-elsayad-yt092.mp3",
+      "bytes": 17509057
+    },
+    {
+      "id": "YT-093",
+      "title": "النساء ومريم 76 من كفر العمار",
+      "surahs": [
+        4,
+        19
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 5296,
+      "file": "shaaban-elsayad-yt093.mp3",
+      "bytes": 63554691
+    },
+    {
+      "id": "YT-094",
+      "title": "مقطع روعة من سورة المائدة عام 1980",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": "1980",
+      "type": null,
+      "note": null,
+      "seconds": 505,
+      "file": "shaaban-elsayad-yt094.mp3",
+      "bytes": 6062815
+    },
+    {
+      "id": "YT-095",
+      "title": "مقطع رائع من سورة المائدة",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 87,
+      "file": "shaaban-elsayad-yt095.mp3",
+      "bytes": 1044477
+    },
+    {
+      "id": "YT-096",
+      "title": "المائدة فجر{إِذْ قَالَ الْحَوَارِيُّونَ} فجر من مسجد الحسين عام 1976",
+      "surahs": [
+        5
+      ],
+      "place": "مسجد الحسين",
+      "year": "1976",
+      "type": "fajr",
+      "note": null,
+      "seconds": 794,
+      "file": "shaaban-elsayad-yt096.mp3",
+      "bytes": 9529849
+    },
+    {
+      "id": "YT-097",
+      "title": "المائدة فجر{يَا أَيُّهَا الَّذِينَ آمَنُواْ لاَ تَتَّخِذُواْ الْيَهُودَ}",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1456,
+      "file": "shaaban-elsayad-yt097.mp3",
+      "bytes": 17468746
+    },
+    {
+      "id": "YT-098",
+      "title": "سورة المائدة امسية {يَوْمَ يَجْمَعُ اللّهُ الرُّسُلَ }",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 1747,
+      "file": "shaaban-elsayad-yt098.mp3",
+      "bytes": 20962150
+    },
+    {
+      "id": "YT-099",
+      "title": "المائدة {يَوْمَ يَجْمَعُ اللّهُ الرُّسُلَ} من عابدين",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2028,
+      "file": "shaaban-elsayad-yt099.mp3",
+      "bytes": 24336355
+    },
+    {
+      "id": "YT-100",
+      "title": "المائدة من شبراخلفون عام 1974",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": "1974",
+      "type": null,
+      "note": null,
+      "seconds": 2596,
+      "file": "shaaban-elsayad-yt100.mp3",
+      "bytes": 31147509
+    },
+    {
+      "id": "YT-101",
+      "title": "المائده {يَوْمَ يَجْمَعُ اللَّهُ الرُّسُلَ} امسيه فى ذكرى الشيخ احمد السعدنى",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 1637,
+      "file": "shaaban-elsayad-yt101.mp3",
+      "bytes": 19646779
+    },
+    {
+      "id": "YT-102",
+      "title": "المائده {يَوْمَ يَجْمَعُ اللَّهُ الرُّسُلَ} من كفر عشما",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2534,
+      "file": "shaaban-elsayad-yt102.mp3",
+      "bytes": 30410014
+    },
+    {
+      "id": "YT-103",
+      "title": "المائده {يَا أَيُّهَا الرَّسُولُ لَا يَحْزُنْكَ} فجر",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1988,
+      "file": "shaaban-elsayad-yt103.mp3",
+      "bytes": 23861958
+    },
+    {
+      "id": "YT-105",
+      "title": "مقطع رائع جدا من سوره المائده",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 277,
+      "file": "shaaban-elsayad-yt105.mp3",
+      "bytes": 3329039
+    },
+    {
+      "id": "YT-106",
+      "title": "«وأتل عليهم نبأ ابنى أدم بالحق» مقطع رائع من سورة المائدة عام 1976",
+      "surahs": [
+        5
+      ],
+      "place": null,
+      "year": "1976",
+      "type": null,
+      "note": null,
+      "seconds": 800,
+      "file": "shaaban-elsayad-yt106.mp3",
+      "bytes": 9602005
+    },
+    {
+      "id": "YT-107",
+      "title": "المائده {لَتَجِدَنَّ أَشَدَّ النَّاسِ عَدَاوَةً} فجر مع التلاوة القصيره من البقره",
+      "surahs": [
+        5,
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2574,
+      "file": "shaaban-elsayad-yt107.mp3",
+      "bytes": 30894071
+    },
+    {
+      "id": "YT-108",
+      "title": "سورة المائدة (فجر) مع التلاوة القصيرة من سورة الاسراء",
+      "surahs": [
+        5,
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2106,
+      "file": "shaaban-elsayad-yt108.mp3",
+      "bytes": 25277251
+    },
+    {
+      "id": "YT-109",
+      "title": "سورتى المائدة والنازعات من سرادق عابدين",
+      "surahs": [
+        5,
+        79
+      ],
+      "place": "سرادق عابدين",
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 2150,
+      "file": "shaaban-elsayad-yt109.mp3",
+      "bytes": 25801676
+    },
+    {
+      "id": "YT-111",
+      "title": "الانعام { قُلْ فَلِلَّهِ الْحُجَّةُ الْبَالِغَةُ }",
+      "surahs": [
+        6
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 852,
+      "file": "shaaban-elsayad-yt111.mp3",
+      "bytes": 10221020
+    },
+    {
+      "id": "YT-114",
+      "title": "الأنعام {إِنَّ اللّهَ فَالِقُ الْحَبِّ وَالنَّوَى} من عابدين",
+      "surahs": [
+        6
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2119,
+      "file": "shaaban-elsayad-yt114.mp3",
+      "bytes": 25423364
+    },
+    {
+      "id": "YT-118",
+      "title": "الأنعام (إِنَّ اللَّهَ فَالِقُ الْحَبِّ وَالنَّوَىٰ) من منوف",
+      "surahs": [
+        6
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2371,
+      "file": "shaaban-elsayad-yt118.mp3",
+      "bytes": 28448970
+    },
+    {
+      "id": "YT-120",
+      "title": "الأنعام {وَلَقَدْ جِئْتُمُونَا فُرَادَى} فجر فى رمضان من رحاب مسجد الحسين",
+      "surahs": [
+        6
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1870,
+      "file": "shaaban-elsayad-yt120.mp3",
+      "bytes": 22438531
+    },
+    {
+      "id": "YT-121",
+      "title": "الأنعام {إِنَّ اللّهَ فَالِقُ الْحَبِّ} قران جمعه من مسجد النفيس بدمياط",
+      "surahs": [
+        6
+      ],
+      "place": "مسجد النفيس بدمياط",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1611,
+      "file": "shaaban-elsayad-yt121.mp3",
+      "bytes": 19327971
+    },
+    {
+      "id": "YT-122",
+      "title": "مقطع رائع من سوره الانعام",
+      "surahs": [
+        6
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 273,
+      "file": "shaaban-elsayad-yt122.mp3",
+      "bytes": 3274802
+    },
+    {
+      "id": "YT-124",
+      "title": "مقطع رائع من سوره الانعام",
+      "surahs": [
+        6
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 208,
+      "file": "shaaban-elsayad-yt124.mp3",
+      "bytes": 2499569
+    },
+    {
+      "id": "YT-125",
+      "title": "الأنعام { إِنَّ اللَّهَ فَالِقُ الْحَبِّ وَالنَّوَىٰ ۖ } فجر رمضان1989 من الحسين",
+      "surahs": [
+        6
+      ],
+      "place": null,
+      "year": "1989",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1759,
+      "file": "shaaban-elsayad-yt125.mp3",
+      "bytes": 21110801
+    },
+    {
+      "id": "YT-126",
+      "title": "الأنعام (وَلَقَدْ جِئْتُمُونَا فُرَادَى } استديو",
+      "surahs": [
+        6
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 575,
+      "file": "shaaban-elsayad-yt126.mp3",
+      "bytes": 6903996
+    },
+    {
+      "id": "YT-127",
+      "title": "الانعام { وَهُوَ الَّذِي أَنْشَأَ جَنَّاتٍ} مع التلاوة القصيرة من الكهف",
+      "surahs": [
+        6,
+        18
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2461,
+      "file": "shaaban-elsayad-yt127.mp3",
+      "bytes": 29528165
+    },
+    {
+      "id": "YT-131",
+      "title": "الأعراف{ وَاتْلُ عَلَيْهِمْ نَبَأَ الَّذِي آتَيْنَاهُ آيَاتِنَا}",
+      "surahs": [
+        7
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 346,
+      "file": "shaaban-elsayad-yt131.mp3",
+      "bytes": 4150420
+    },
+    {
+      "id": "YT-132",
+      "title": "سورة الأعراف {وَوَاعَدْنَا مُوسَى ثَلاَثِينَ لَيْلَةً} فجر",
+      "surahs": [
+        7
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1251,
+      "file": "shaaban-elsayad-yt132.mp3",
+      "bytes": 15016804
+    },
+    {
+      "id": "YT-135",
+      "title": "الأعراف {إِنَّ وَلِيِّيَ اللَّهُ الَّذِي نَزَّلَ الْكِتَابَ ۖ} استديو",
+      "surahs": [
+        7
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 280,
+      "file": "shaaban-elsayad-yt135.mp3",
+      "bytes": 3357315
+    },
+    {
+      "id": "YT-137",
+      "title": "الاعراف والاعلى من ايران",
+      "surahs": [
+        7,
+        87
+      ],
+      "place": "إيران",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1199,
+      "file": "shaaban-elsayad-yt137.mp3",
+      "bytes": 14385616
+    },
+    {
+      "id": "YT-138",
+      "title": "الانفال {وَاعْلَمُوا أَنَّمَا غَنِمْتُمْ مِنْ شَيْءٍ }",
+      "surahs": [
+        8
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1809,
+      "file": "shaaban-elsayad-yt138.mp3",
+      "bytes": 21707493
+    },
+    {
+      "id": "YT-139",
+      "title": "الانفال {وَمَا جَعَلَهُ اللّهُ إِلاَّ بُشْرَى} تلاوة قصيرة فجر",
+      "surahs": [
+        8
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 573,
+      "file": "shaaban-elsayad-yt139.mp3",
+      "bytes": 6872568
+    },
+    {
+      "id": "YT-141",
+      "title": "الانفال ﴿ يا أيها الذين آمنوا أطيعوا الله ورسوله ﴾ فجر",
+      "surahs": [
+        8
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1670,
+      "file": "shaaban-elsayad-yt141.mp3",
+      "bytes": 20040143
+    },
+    {
+      "id": "YT-142",
+      "title": "اول الانفال فجر مع التلاوة القصيره من الحج",
+      "surahs": [
+        8
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2260,
+      "file": "shaaban-elsayad-yt142.mp3",
+      "bytes": 27116156
+    },
+    {
+      "id": "YT-143",
+      "title": "الأنفال﴿يَا أَيُّهَا الَّذِينَ آَمَنُوا أَطِيعُوا اللَّهَ} فجر",
+      "surahs": [
+        8
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1843,
+      "file": "shaaban-elsayad-yt143.mp3",
+      "bytes": 22117051
+    },
+    {
+      "id": "YT-146",
+      "title": "الانفال والنصر فى ذكرى العاشر من رمضان من رحاب مسجد الحسين",
+      "surahs": [
+        8,
+        110
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1838,
+      "file": "shaaban-elsayad-yt146.mp3",
+      "bytes": 22052942
+    },
+    {
+      "id": "YT-147",
+      "title": "التوبه{إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ ..} فجر",
+      "surahs": [
+        9
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1477,
+      "file": "shaaban-elsayad-yt147.mp3",
+      "bytes": 17727727
+    },
+    {
+      "id": "YT-148",
+      "title": "التوبة ﴿ إِنَّمَا يَعْمُرُ مَسَاجِدَ اللَّهِ ﴾",
+      "surahs": [
+        9
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1642,
+      "file": "shaaban-elsayad-yt148.mp3",
+      "bytes": 19701271
+    },
+    {
+      "id": "YT-149",
+      "title": "سورة التوبة مرتل من الاية (1-40)",
+      "surahs": [
+        9
+      ],
+      "place": null,
+      "year": null,
+      "type": "murattal",
+      "note": null,
+      "seconds": 1141,
+      "file": "shaaban-elsayad-yt149.mp3",
+      "bytes": 13695288
+    },
+    {
+      "id": "YT-150",
+      "title": "التوبه {إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ }استديو",
+      "surahs": [
+        9
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 705,
+      "file": "shaaban-elsayad-yt150.mp3",
+      "bytes": 8458078
+    },
+    {
+      "id": "YT-151",
+      "title": "التوبه{إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ} احتفال بالعام الهجرى من الشعرانى",
+      "surahs": [
+        9
+      ],
+      "place": null,
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 924,
+      "file": "shaaban-elsayad-yt151.mp3",
+      "bytes": 11087506
+    },
+    {
+      "id": "YT-152",
+      "title": "التوبه {إِلَّا تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ} تلاوة قصيره فجر",
+      "surahs": [
+        9
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 410,
+      "file": "shaaban-elsayad-yt152.mp3",
+      "bytes": 4919135
+    },
+    {
+      "id": "YT-154",
+      "title": "التوبه{أَجَعَلْتُمْ سِقَايَةَ الْحَاجِّ} فجر مع التلاوه القصيره من(طه)",
+      "surahs": [
+        9
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2251,
+      "file": "shaaban-elsayad-yt154.mp3",
+      "bytes": 27008305
+    },
+    {
+      "id": "YT-156",
+      "title": "المجموعة الثالثة : حلقة (8) من سورة التوبة صلاة جمعة من مسجد التليفزيون عام 84",
+      "surahs": [
+        9
+      ],
+      "place": "مسجد التليفزيون",
+      "year": null,
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1737,
+      "file": "shaaban-elsayad-yt156.mp3",
+      "bytes": 20850731
+    },
+    {
+      "id": "YT-157",
+      "title": "التوبه فجر{إِنَّ اللَّهَ اشْتَرَىٰ مِنَ الْمُؤْمِنِينَ}مع التلاوة القصيره من يونس",
+      "surahs": [
+        9,
+        10
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2332,
+      "file": "shaaban-elsayad-yt157.mp3",
+      "bytes": 27979773
+    },
+    {
+      "id": "YT-158",
+      "title": "التوبه {إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ} فجرمع التلاوة القصيره من الفرقان",
+      "surahs": [
+        9,
+        25
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1552,
+      "file": "shaaban-elsayad-yt158.mp3",
+      "bytes": 18626133
+    },
+    {
+      "id": "YT-159",
+      "title": "التوبة والعلق « احتفال بمناسبة العام الهجرى الجديد »",
+      "surahs": [
+        9,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 1413,
+      "file": "shaaban-elsayad-yt159.mp3",
+      "bytes": 16962183
+    },
+    {
+      "id": "YT-160",
+      "title": "التوبة والعلق",
+      "surahs": [
+        9,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1395,
+      "file": "shaaban-elsayad-yt160.mp3",
+      "bytes": 16742622
+    },
+    {
+      "id": "YT-161",
+      "title": "يونس {وَجَاوَزْنَا بِبَنِي إِسْرَائِيلَ الْبَحْرَ فَأَتْبَعَهُمْ فِرْعَوْنَ } فجر",
+      "surahs": [
+        10
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1764,
+      "file": "shaaban-elsayad-yt161.mp3",
+      "bytes": 21163669
+    },
+    {
+      "id": "YT-162",
+      "title": "يونس {إِنَّ رَبَّكُمُ اللهُ الَّذِي خَلَقَ السَّمَوَاتِ} تلاوة قصيره فجر",
+      "surahs": [
+        10
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 510,
+      "file": "shaaban-elsayad-yt162.mp3",
+      "bytes": 6122449
+    },
+    {
+      "id": "YT-163",
+      "title": "مقطع رائع من سورة يونس",
+      "surahs": [
+        10
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 430,
+      "file": "shaaban-elsayad-yt163.mp3",
+      "bytes": 5156571
+    },
+    {
+      "id": "YT-165",
+      "title": "سورة هود من ايران",
+      "surahs": [
+        11
+      ],
+      "place": "إيران",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1748,
+      "file": "shaaban-elsayad-yt165.mp3",
+      "bytes": 20971705
+    },
+    {
+      "id": "YT-166",
+      "title": "سورة هود فجر( َمَا مِن دَآبَّةٍ فِي الأَرْضِ إِلاَّ عَلَى اللّهِ رِزْقُهَا)",
+      "surahs": [
+        11
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1537,
+      "file": "shaaban-elsayad-yt166.mp3",
+      "bytes": 18441800
+    },
+    {
+      "id": "YT-167",
+      "title": "سورة هود من الاسكندرية",
+      "surahs": [
+        11
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1735,
+      "file": "shaaban-elsayad-yt167.mp3",
+      "bytes": 20820623
+    },
+    {
+      "id": "YT-168",
+      "title": "هود {وَأُوحِيَ إِلَى نُوحٍ أَنَّهُ لَن يُؤْمِنَ مِن قَوْمِكَ} من صراوة - اشمون",
+      "surahs": [
+        11
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2234,
+      "file": "shaaban-elsayad-yt168.mp3",
+      "bytes": 26808302
+    },
+    {
+      "id": "YT-170",
+      "title": "مقطع جميل وخاشع من سورة هود عام 1979",
+      "surahs": [
+        11
+      ],
+      "place": null,
+      "year": "1979",
+      "type": null,
+      "note": null,
+      "seconds": 520,
+      "file": "shaaban-elsayad-yt170.mp3",
+      "bytes": 6242144
+    },
+    {
+      "id": "YT-171",
+      "title": "تلاوة رائعة من سورة هود عزاء عام 1979",
+      "surahs": [
+        11
+      ],
+      "place": null,
+      "year": "1979",
+      "type": "azaa",
+      "note": null,
+      "seconds": 2602,
+      "file": "shaaban-elsayad-yt171.mp3",
+      "bytes": 31220387
+    },
+    {
+      "id": "YT-172",
+      "title": "المجموعة الثالثة : حلقة (12) من سورة هود فجر الحسين مع التلاوه القصيره من الفتح",
+      "surahs": [
+        11,
+        48
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2476,
+      "file": "shaaban-elsayad-yt172.mp3",
+      "bytes": 29715662
+    },
+    {
+      "id": "YT-173",
+      "title": "التلاوة الرائعة لسورة يوسف من مسجد الحسين",
+      "surahs": [
+        12
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 2289,
+      "file": "shaaban-elsayad-yt173.mp3",
+      "bytes": 27469657
+    },
+    {
+      "id": "YT-174",
+      "title": "سورة يوسف فجر{ لَّقَدْ كَانَ فِي يُوسُفَ وَإِخْوَتِهِ آيَاتٌ لِّلسَّائِلِينَ }",
+      "surahs": [
+        12
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1866,
+      "file": "shaaban-elsayad-yt174.mp3",
+      "bytes": 22397480
+    },
+    {
+      "id": "YT-176",
+      "title": "اول يوسف من منوف",
+      "surahs": [
+        12
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2976,
+      "file": "shaaban-elsayad-yt176.mp3",
+      "bytes": 35708526
+    },
+    {
+      "id": "YT-179",
+      "title": "سورة الرعد (فجر)",
+      "surahs": [
+        13
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2106,
+      "file": "shaaban-elsayad-yt179.mp3",
+      "bytes": 25268831
+    },
+    {
+      "id": "YT-180",
+      "title": "الرعد(أَفَمَــن يَعْلَمُ أَنَّمَا أُنزِلَ إِلَيْكَ) صلاة جمعه",
+      "surahs": [
+        13
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1104,
+      "file": "shaaban-elsayad-yt180.mp3",
+      "bytes": 13244454
+    },
+    {
+      "id": "YT-181",
+      "title": "مقطع رائع من سوره الرعد",
+      "surahs": [
+        13
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 166,
+      "file": "shaaban-elsayad-yt181.mp3",
+      "bytes": 1988643
+    },
+    {
+      "id": "YT-182",
+      "title": "«الذين أمنوا وتطمئن قلوبهم بذكر الله» مقطع رائع من سورة الرعد عام 1981",
+      "surahs": [
+        13
+      ],
+      "place": null,
+      "year": "1981",
+      "type": null,
+      "note": null,
+      "seconds": 710,
+      "file": "shaaban-elsayad-yt182.mp3",
+      "bytes": 8522014
+    },
+    {
+      "id": "YT-184",
+      "title": "ابراهيم {أَلَمْ تَرَ أَنَّ اللَّهَ خَلَقَ السَّمَاوَاتِ وَالأَرْضَ بِالْحَقِّ }",
+      "surahs": [
+        14
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1695,
+      "file": "shaaban-elsayad-yt184.mp3",
+      "bytes": 20337526
+    },
+    {
+      "id": "YT-185",
+      "title": "مقطع خاشع من سورة ابراهيم عام1977",
+      "surahs": [
+        14
+      ],
+      "place": null,
+      "year": "1977",
+      "type": null,
+      "note": null,
+      "seconds": 851,
+      "file": "shaaban-elsayad-yt185.mp3",
+      "bytes": 10207324
+    },
+    {
+      "id": "YT-186",
+      "title": "«وإذ قال إبراهيم رب إجعل هذا البلد آمنا» مقطع رائع من سورة ابراهيم",
+      "surahs": [
+        14
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 610,
+      "file": "shaaban-elsayad-yt186.mp3",
+      "bytes": 7322200
+    },
+    {
+      "id": "YT-188",
+      "title": "الحجر والنحل",
+      "surahs": [
+        15,
+        16
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1729,
+      "file": "shaaban-elsayad-yt188.mp3",
+      "bytes": 20750394
+    },
+    {
+      "id": "YT-189",
+      "title": "سورة النحل(فجر)",
+      "surahs": [
+        16
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1163,
+      "file": "shaaban-elsayad-yt189.mp3",
+      "bytes": 13954375
+    },
+    {
+      "id": "YT-190",
+      "title": "المجموعة الثالثة : حلقة (6) من سورة النحل فجر عام 1982",
+      "surahs": [
+        16
+      ],
+      "place": null,
+      "year": "1982",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1687,
+      "file": "shaaban-elsayad-yt190.mp3",
+      "bytes": 20245769
+    },
+    {
+      "id": "YT-191",
+      "title": "مقطع رائع من سورة النحل عام 1982",
+      "surahs": [
+        16
+      ],
+      "place": null,
+      "year": "1982",
+      "type": null,
+      "note": null,
+      "seconds": 556,
+      "file": "shaaban-elsayad-yt191.mp3",
+      "bytes": 6676590
+    },
+    {
+      "id": "YT-192",
+      "title": "سورة الاسراء(تلاوة قصيرة فجر)",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 568,
+      "file": "shaaban-elsayad-yt192.mp3",
+      "bytes": 6811800
+    },
+    {
+      "id": "YT-193",
+      "title": "الاسراء { وَقَضَى رَبُّكَ أَلاَّ تَعْبُدُواْ إِلاَّ إِيَّاهُ } من روض الفرج",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1923,
+      "file": "shaaban-elsayad-yt193.mp3",
+      "bytes": 23080520
+    },
+    {
+      "id": "YT-194",
+      "title": "الإسراء فجر {وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ } مع التلاوة القصيرة من الاسراء",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2133,
+      "file": "shaaban-elsayad-yt194.mp3",
+      "bytes": 25595822
+    },
+    {
+      "id": "YT-196",
+      "title": "سورة الاسراء فى عزاء والدة الشيخ محمودعلى البنا",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "azaa",
+      "note": null,
+      "seconds": 2140,
+      "file": "shaaban-elsayad-yt196.mp3",
+      "bytes": 25679578
+    },
+    {
+      "id": "YT-197",
+      "title": "الاسراء (وَقَضَى رَبُّكَ أَلاَّ تَعْبُدُواْ إِلاَّ إِيَّاهُ) من الباجور",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1915,
+      "file": "shaaban-elsayad-yt197.mp3",
+      "bytes": 22981458
+    },
+    {
+      "id": "YT-198",
+      "title": "الاسراء [وَقَضَى رَبُّكَ أَلاَّ تَعْبُدُواْ إِلاَّ إِيَّاهُ] من ايران",
+      "surahs": [
+        17
+      ],
+      "place": "إيران",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1882,
+      "file": "shaaban-elsayad-yt198.mp3",
+      "bytes": 22590531
+    },
+    {
+      "id": "YT-199",
+      "title": "الإسراء {وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ } صلاة جمعة",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1311,
+      "file": "shaaban-elsayad-yt199.mp3",
+      "bytes": 15731815
+    },
+    {
+      "id": "YT-200",
+      "title": "مقطع رائع من سورة الاسراء",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 572,
+      "file": "shaaban-elsayad-yt200.mp3",
+      "bytes": 6859638
+    },
+    {
+      "id": "YT-206",
+      "title": "الإسراء {وَقَضَى رَبُّكَ أَلاَّ تَعْبُدُواْ إِلاَّ إِيَّاهُ} من المنصورة",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3726,
+      "file": "shaaban-elsayad-yt206.mp3",
+      "bytes": 44715561
+    },
+    {
+      "id": "YT-207",
+      "title": "الإسراء{سُبْحَانَ الَّذِي أَسْرَى بِعَبْدِهِ}.صلاه جمعه من مسجد ابو العزايم",
+      "surahs": [
+        17
+      ],
+      "place": "مسجد ابو العزايم",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1472,
+      "file": "shaaban-elsayad-yt207.mp3",
+      "bytes": 17660636
+    },
+    {
+      "id": "YT-208",
+      "title": "سوره الإسراء {وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ} استديو",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 2242,
+      "file": "shaaban-elsayad-yt208.mp3",
+      "bytes": 26910173
+    },
+    {
+      "id": "YT-209",
+      "title": "الاسراء من منوف",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2009,
+      "file": "shaaban-elsayad-yt209.mp3",
+      "bytes": 24109217
+    },
+    {
+      "id": "YT-210",
+      "title": "الأسراء { وَقَضَى رَبُّكَ أَلاَّ تَعْبُدُواْ إِلاَّ إِيَّاهُ} فجر",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1573,
+      "file": "shaaban-elsayad-yt210.mp3",
+      "bytes": 18873743
+    },
+    {
+      "id": "YT-211",
+      "title": "الاسراء من بنى سويف",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1374,
+      "file": "shaaban-elsayad-yt211.mp3",
+      "bytes": 16494426
+    },
+    {
+      "id": "YT-212",
+      "title": "الاسراء {وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ} من صراوة - اشمون",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2097,
+      "file": "shaaban-elsayad-yt212.mp3",
+      "bytes": 25170700
+    },
+    {
+      "id": "YT-213",
+      "title": "الاسراء{وَقَضَى رَبُّكَ} امسيه من مسجد سيدى شبل",
+      "surahs": [
+        17
+      ],
+      "place": "مسجد سيدى شبل لاول مرة",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1619,
+      "file": "shaaban-elsayad-yt213.mp3",
+      "bytes": 19426059
+    },
+    {
+      "id": "YT-214",
+      "title": "الإسراء{إِنْ أَحْسَنتُمْ أَحْسَنتُمْ لِأَنفُسِكُمْ} من سلامون",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2664,
+      "file": "shaaban-elsayad-yt214.mp3",
+      "bytes": 31967244
+    },
+    {
+      "id": "YT-215",
+      "title": "الإسراء {وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ} من فوه",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2373,
+      "file": "shaaban-elsayad-yt215.mp3",
+      "bytes": 28476259
+    },
+    {
+      "id": "YT-216",
+      "title": "مقطع من سوره الاسراء فى الستينيات قبل التحاقه بالاذاعه",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 574,
+      "file": "shaaban-elsayad-yt216.mp3",
+      "bytes": 6884158
+    },
+    {
+      "id": "YT-217",
+      "title": "الإسراء {سُبْحَانَ الَّذِي أَسْرَىٰ} من سرادق عابدين",
+      "surahs": [
+        17
+      ],
+      "place": "سرادق عابدين",
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 2397,
+      "file": "shaaban-elsayad-yt217.mp3",
+      "bytes": 28768409
+    },
+    {
+      "id": "YT-218",
+      "title": "الإسراء قران جمعه من مسجد محمد ماضى ابو العزيم 25 رجب عام 1981",
+      "surahs": [
+        17
+      ],
+      "place": "مسجد محمد ماضى ابو العزيم",
+      "year": "1981",
+      "type": "mosque",
+      "note": null,
+      "seconds": 1492,
+      "file": "shaaban-elsayad-yt218.mp3",
+      "bytes": 17908871
+    },
+    {
+      "id": "YT-219",
+      "title": "مقطع ابداعى من سوره الإسراء عام 1981",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": "1981",
+      "type": null,
+      "note": null,
+      "seconds": 386,
+      "file": "shaaban-elsayad-yt219.mp3",
+      "bytes": 4629020
+    },
+    {
+      "id": "YT-221",
+      "title": "«لاتجعل مع الله إلهاً أخر» مقطع رائع من سورة الإسراء عام 1980",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": "1980",
+      "type": null,
+      "note": null,
+      "seconds": 505,
+      "file": "shaaban-elsayad-yt221.mp3",
+      "bytes": 6062201
+    },
+    {
+      "id": "YT-222",
+      "title": "الإسراء {وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ} من جزي - منوف",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3213,
+      "file": "shaaban-elsayad-yt222.mp3",
+      "bytes": 38560412
+    },
+    {
+      "id": "YT-223",
+      "title": "مقطع رائع من سوره الإسراء",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 348,
+      "file": "shaaban-elsayad-yt223.mp3",
+      "bytes": 4173425
+    },
+    {
+      "id": "YT-224",
+      "title": "الإسراء { وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ } احتفال الإذاعة بغرة شهر جماد عام 1979",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": "1979",
+      "type": "studio",
+      "note": null,
+      "seconds": 1576,
+      "file": "shaaban-elsayad-yt224.mp3",
+      "bytes": 18912498
+    },
+    {
+      "id": "YT-226",
+      "title": "ختام سورة الإسراء تلاوة رائعة عام 1976",
+      "surahs": [
+        17
+      ],
+      "place": null,
+      "year": "1976",
+      "type": null,
+      "note": null,
+      "seconds": 815,
+      "file": "shaaban-elsayad-yt226.mp3",
+      "bytes": 9782764
+    },
+    {
+      "id": "YT-227",
+      "title": "الإسراء { سُنَّة مَنْ قَدْ أَرْسَلْنَا} تلاوة قصيره فجر من مسجد الشبراوى عام 1975",
+      "surahs": [
+        17
+      ],
+      "place": "مسجد الشبراوى",
+      "year": "1975",
+      "type": "fajr",
+      "note": null,
+      "seconds": 862,
+      "file": "shaaban-elsayad-yt227.mp3",
+      "bytes": 10339314
+    },
+    {
+      "id": "YT-228",
+      "title": "الإسراء {وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا} من ايران عام 1991",
+      "surahs": [
+        17
+      ],
+      "place": "إيران",
+      "year": "1991",
+      "type": null,
+      "note": null,
+      "seconds": 1782,
+      "file": "shaaban-elsayad-yt228.mp3",
+      "bytes": 21383250
+    },
+    {
+      "id": "YT-230",
+      "title": "الاسراء والفتح",
+      "surahs": [
+        17,
+        48
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3843,
+      "file": "shaaban-elsayad-yt230.mp3",
+      "bytes": 46118882
+    },
+    {
+      "id": "YT-231",
+      "title": "الاسراء والحشر",
+      "surahs": [
+        17,
+        59
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1648,
+      "file": "shaaban-elsayad-yt231.mp3",
+      "bytes": 19776670
+    },
+    {
+      "id": "YT-232",
+      "title": "الإسراء والنازعات مسجد سيدى سعيد المغربى بقرية برما بالغربية عام 1981",
+      "surahs": [
+        17,
+        79
+      ],
+      "place": "مسجد سيدى سعيد المغربى بقرية برما بالغربية",
+      "year": "1981",
+      "type": "mosque",
+      "note": null,
+      "seconds": 1693,
+      "file": "shaaban-elsayad-yt232.mp3",
+      "bytes": 20318495
+    },
+    {
+      "id": "YT-233",
+      "title": "الاسراء والتكوير (صلاة جمعة) مع الاذان",
+      "surahs": [
+        17,
+        81
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1613,
+      "file": "shaaban-elsayad-yt233.mp3",
+      "bytes": 19353301
+    },
+    {
+      "id": "YT-234",
+      "title": "الاسراء والطارق والنصر *8رمضان 1980* من مسجد عرفة بشبين الكوم",
+      "surahs": [
+        17,
+        86,
+        110
+      ],
+      "place": "مسجد عرفة بشبين الكوم",
+      "year": "1980",
+      "type": "mosque",
+      "note": null,
+      "seconds": 1634,
+      "file": "shaaban-elsayad-yt234.mp3",
+      "bytes": 19604740
+    },
+    {
+      "id": "YT-235",
+      "title": "الإسراء{وَبِالْحَقِّ أَنزَلْنَاهُ وَبِالْحَقِّ نَزَلَ} والكوثر من ايران",
+      "surahs": [
+        17,
+        108
+      ],
+      "place": "إيران",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1378,
+      "file": "shaaban-elsayad-yt235.mp3",
+      "bytes": 16536777
+    },
+    {
+      "id": "YT-236",
+      "title": "الكهف (قران جمعة) من مسجد الشعرانى",
+      "surahs": [
+        18
+      ],
+      "place": "مسجد الشعرانى",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1683,
+      "file": "shaaban-elsayad-yt236.mp3",
+      "bytes": 20199200
+    },
+    {
+      "id": "YT-238",
+      "title": "الكهف تلاوة قصيره فجر",
+      "surahs": [
+        18
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 615,
+      "file": "shaaban-elsayad-yt238.mp3",
+      "bytes": 7376238
+    },
+    {
+      "id": "YT-239",
+      "title": "الكهف {وَتَرَى الشَّمْسَ إِذَا طَلَعَت} فجر من مسجد الحسين",
+      "surahs": [
+        18
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1757,
+      "file": "shaaban-elsayad-yt239.mp3",
+      "bytes": 21090280
+    },
+    {
+      "id": "YT-240",
+      "title": "ومقطع رائع من سورة الكهف -مسجدالشعرانى 1979",
+      "surahs": [
+        18
+      ],
+      "place": "مسجدالشعرانى",
+      "year": "1979",
+      "type": "mosque",
+      "note": null,
+      "seconds": 570,
+      "file": "shaaban-elsayad-yt240.mp3",
+      "bytes": 6841776
+    },
+    {
+      "id": "YT-241",
+      "title": "الكهف ومريم من صنصفط",
+      "surahs": [
+        18,
+        19
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3108,
+      "file": "shaaban-elsayad-yt241.mp3",
+      "bytes": 37302839
+    },
+    {
+      "id": "YT-242",
+      "title": "الكهف ومريم فجر من مسجد الحسين",
+      "surahs": [
+        18,
+        19
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1410,
+      "file": "shaaban-elsayad-yt242.mp3",
+      "bytes": 16925780
+    },
+    {
+      "id": "YT-243",
+      "title": "الكهف ومريم من سرادق عابدين",
+      "surahs": [
+        18,
+        19
+      ],
+      "place": "سرادق عابدين",
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 1959,
+      "file": "shaaban-elsayad-yt243.mp3",
+      "bytes": 23511140
+    },
+    {
+      "id": "YT-245",
+      "title": "الكهف ومريم من المنصوره",
+      "surahs": [
+        18,
+        19
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2438,
+      "file": "shaaban-elsayad-yt245.mp3",
+      "bytes": 29259556
+    },
+    {
+      "id": "YT-246",
+      "title": "المجموعة الثالثة : حلقة (17) من الكهف ومريم فجر فى 22جماد الاول 1987",
+      "surahs": [
+        18,
+        19
+      ],
+      "place": null,
+      "year": "1987",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1891,
+      "file": "shaaban-elsayad-yt246.mp3",
+      "bytes": 22691176
+    },
+    {
+      "id": "YT-247",
+      "title": "الكهف والأعلى والعلق (جمعه) فى الثمانينات",
+      "surahs": [
+        18,
+        87,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1708,
+      "file": "shaaban-elsayad-yt247.mp3",
+      "bytes": 20498516
+    },
+    {
+      "id": "YT-249",
+      "title": "اخر الكهف والعلق تلاوة قصيرة (فجر)",
+      "surahs": [
+        18,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 658,
+      "file": "shaaban-elsayad-yt249.mp3",
+      "bytes": 7901942
+    },
+    {
+      "id": "YT-251",
+      "title": "سورة مريم من كفر العمار",
+      "surahs": [
+        19
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2372,
+      "file": "shaaban-elsayad-yt251.mp3",
+      "bytes": 28460500
+    },
+    {
+      "id": "YT-252",
+      "title": "مريم (استديو)",
+      "surahs": [
+        19
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 1174,
+      "file": "shaaban-elsayad-yt252.mp3",
+      "bytes": 14094498
+    },
+    {
+      "id": "YT-253",
+      "title": "مريم {فَحَمَلَتْهُ فَانتَبَذَتْ بِهِ مَكَانًا قَصِيًّا} فجر",
+      "surahs": [
+        19
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1770,
+      "file": "shaaban-elsayad-yt253.mp3",
+      "bytes": 21236979
+    },
+    {
+      "id": "YT-255",
+      "title": "«فناداها من تحتها ألا تحزنى» مقطع رائع من سورة مريم عام 1975",
+      "surahs": [
+        19
+      ],
+      "place": null,
+      "year": "1975",
+      "type": null,
+      "note": null,
+      "seconds": 685,
+      "file": "shaaban-elsayad-yt255.mp3",
+      "bytes": 8220783
+    },
+    {
+      "id": "YT-257",
+      "title": "مريم",
+      "surahs": [
+        19
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2511,
+      "file": "shaaban-elsayad-yt257.mp3",
+      "bytes": 30132865
+    },
+    {
+      "id": "YT-258",
+      "title": "«إنا نحن نرث الأرض ومن عليها» مقطع رائع من سورة مريم عام 1980",
+      "surahs": [
+        19
+      ],
+      "place": null,
+      "year": "1980",
+      "type": null,
+      "note": null,
+      "seconds": 515,
+      "file": "shaaban-elsayad-yt258.mp3",
+      "bytes": 6180268
+    },
+    {
+      "id": "YT-259",
+      "title": "اخر مريم واول طة من رحاب المسجد الكبير - شبرا بخوم - منوفيه",
+      "surahs": [
+        19,
+        20
+      ],
+      "place": "المسجد الكبير - شبرا بخوم - منوفيه",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1777,
+      "file": "shaaban-elsayad-yt259.mp3",
+      "bytes": 21320427
+    },
+    {
+      "id": "YT-261",
+      "title": "مقطع رائع من سورة طة",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 66,
+      "file": "shaaban-elsayad-yt261.mp3",
+      "bytes": 790870
+    },
+    {
+      "id": "YT-262",
+      "title": "أول طه امسية مسجلة من مسجد العارف بالله سيدى ابو حلاوة",
+      "surahs": [
+        20
+      ],
+      "place": "مسجد العارف بالله سيدى ابو حلاوة",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1897,
+      "file": "shaaban-elsayad-yt262.mp3",
+      "bytes": 22760742
+    },
+    {
+      "id": "YT-263",
+      "title": "سورة طه الايات(1- 41)",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2693,
+      "file": "shaaban-elsayad-yt263.mp3",
+      "bytes": 32313030
+    },
+    {
+      "id": "YT-265",
+      "title": "سورة طه اقدم تسجيل عام 1958 الجزء الثانى",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": "1958",
+      "type": null,
+      "note": null,
+      "seconds": 624,
+      "file": "shaaban-elsayad-yt265.mp3",
+      "bytes": 7489480
+    },
+    {
+      "id": "YT-266",
+      "title": "طة من النسيمية",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2591,
+      "file": "shaaban-elsayad-yt266.mp3",
+      "bytes": 31098642
+    },
+    {
+      "id": "YT-267",
+      "title": "اخر طة تلاوة قصيرة فجر",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 466,
+      "file": "shaaban-elsayad-yt267.mp3",
+      "bytes": 5593219
+    },
+    {
+      "id": "YT-271",
+      "title": "طه من صراوة - اشمون",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2641,
+      "file": "shaaban-elsayad-yt271.mp3",
+      "bytes": 31687031
+    },
+    {
+      "id": "YT-273",
+      "title": "طه من اشمون",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2018,
+      "file": "shaaban-elsayad-yt273.mp3",
+      "bytes": 24213303
+    },
+    {
+      "id": "YT-275",
+      "title": "طه من منوف",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3061,
+      "file": "shaaban-elsayad-yt275.mp3",
+      "bytes": 36735829
+    },
+    {
+      "id": "YT-276",
+      "title": "طه من سرادق عابدين عام 1979",
+      "surahs": [
+        20
+      ],
+      "place": "سرادق عابدين",
+      "year": "1979",
+      "type": "hafla",
+      "note": null,
+      "seconds": 2677,
+      "file": "shaaban-elsayad-yt276.mp3",
+      "bytes": 32126726
+    },
+    {
+      "id": "YT-278",
+      "title": "اول طه من كفر الباجور",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2800,
+      "file": "shaaban-elsayad-yt278.mp3",
+      "bytes": 33598572
+    },
+    {
+      "id": "YT-279",
+      "title": "طه من صنصفط",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2399,
+      "file": "shaaban-elsayad-yt279.mp3",
+      "bytes": 28791434
+    },
+    {
+      "id": "YT-280",
+      "title": "طه من قرية كفر الأمير عبد الله بن سلام",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3186,
+      "file": "shaaban-elsayad-yt280.mp3",
+      "bytes": 38234545
+    },
+    {
+      "id": "YT-281",
+      "title": "مقطع رائع من سوره طه",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 254,
+      "file": "shaaban-elsayad-yt281.mp3",
+      "bytes": 3050352
+    },
+    {
+      "id": "YT-283",
+      "title": "طه من المنصورة عام 1986 (غير كاملة)",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": "1986",
+      "type": null,
+      "note": null,
+      "seconds": 670,
+      "file": "shaaban-elsayad-yt283.mp3",
+      "bytes": 8042174
+    },
+    {
+      "id": "YT-284",
+      "title": "مقطع رائع من سورة طه عام 1971",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": "1971",
+      "type": null,
+      "note": null,
+      "seconds": 465,
+      "file": "shaaban-elsayad-yt284.mp3",
+      "bytes": 5581747
+    },
+    {
+      "id": "YT-285",
+      "title": "مقطع رائع جدا من سورة طة",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 320,
+      "file": "shaaban-elsayad-yt285.mp3",
+      "bytes": 3835886
+    },
+    {
+      "id": "YT-286",
+      "title": "طه (1-14)",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 813,
+      "file": "shaaban-elsayad-yt286.mp3",
+      "bytes": 9756710
+    },
+    {
+      "id": "YT-287",
+      "title": "طة { إِنَّمَا إِلَهُكُمُ اللَّهُ } استديو",
+      "surahs": [
+        20
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 1747,
+      "file": "shaaban-elsayad-yt287.mp3",
+      "bytes": 20963567
+    },
+    {
+      "id": "YT-288",
+      "title": "طه والفرقان من كفر الدوار",
+      "surahs": [
+        20,
+        25
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3644,
+      "file": "shaaban-elsayad-yt288.mp3",
+      "bytes": 43731993
+    },
+    {
+      "id": "YT-291",
+      "title": "طة والفجر من عزاء بقرية كفر الترعة مركز شربين بمحافظة الدقهلية",
+      "surahs": [
+        20,
+        89
+      ],
+      "place": "قرية كفر الترعة مركز شربين بمحافظة الدقهلية",
+      "year": null,
+      "type": "azaa",
+      "note": null,
+      "seconds": 4767,
+      "file": "shaaban-elsayad-yt291.mp3",
+      "bytes": 57205835
+    },
+    {
+      "id": "YT-293",
+      "title": "الانبياء {اقْتَرَبَ لِلنَّاسِ حِسَابُهُمْ} فجرمن مسجد الحنفى",
+      "surahs": [
+        21
+      ],
+      "place": "مسجد الحنفى",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1782,
+      "file": "shaaban-elsayad-yt293.mp3",
+      "bytes": 21387446
+    },
+    {
+      "id": "YT-295",
+      "title": "مقطع من سورة الأنبياء",
+      "surahs": [
+        21
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 180,
+      "file": "shaaban-elsayad-yt295.mp3",
+      "bytes": 2166057
+    },
+    {
+      "id": "YT-299",
+      "title": "الحج من ايران",
+      "surahs": [
+        22
+      ],
+      "place": "إيران",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1614,
+      "file": "shaaban-elsayad-yt299.mp3",
+      "bytes": 19369556
+    },
+    {
+      "id": "YT-300",
+      "title": "الحج {الْمُلْكُ يَوْمَئِذٍ لِلَّهِ يَحْكُمُ بَيْنَهُمْ} من نوب طريف - دقهليه",
+      "surahs": [
+        22
+      ],
+      "place": "نوب طريف - دقهليه",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2640,
+      "file": "shaaban-elsayad-yt300.mp3",
+      "bytes": 31677733
+    },
+    {
+      "id": "YT-301",
+      "title": "الحج {يَا أَيُّهَا النَّاسُ ضُرِبَ مَثَلٌ فَاسْتَمِعُوا لَهُ} تلاوة قصيره فجر",
+      "surahs": [
+        22
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 533,
+      "file": "shaaban-elsayad-yt301.mp3",
+      "bytes": 6402386
+    },
+    {
+      "id": "YT-302",
+      "title": "الحج فى احتفال الاذاعه باستقبال شهر ذى الحجه من مسجد الحسين",
+      "surahs": [
+        22
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 1316,
+      "file": "shaaban-elsayad-yt302.mp3",
+      "bytes": 15790155
+    },
+    {
+      "id": "YT-303",
+      "title": "مقطع رائع من سورة الحج عام 1975",
+      "surahs": [
+        22
+      ],
+      "place": null,
+      "year": "1975",
+      "type": null,
+      "note": null,
+      "seconds": 705,
+      "file": "shaaban-elsayad-yt303.mp3",
+      "bytes": 8461476
+    },
+    {
+      "id": "YT-304",
+      "title": "مقطع من سورة الحج - ترتيل خاشع فى عام 1976",
+      "surahs": [
+        22
+      ],
+      "place": null,
+      "year": "1976",
+      "type": null,
+      "note": null,
+      "seconds": 305,
+      "file": "shaaban-elsayad-yt304.mp3",
+      "bytes": 3662591
+    },
+    {
+      "id": "YT-305",
+      "title": "الحج أشهر معلومات من سورة البقرة تلاوة خاشعة عام 1985",
+      "surahs": [
+        22,
+        2
+      ],
+      "place": null,
+      "year": "1985",
+      "type": null,
+      "note": null,
+      "seconds": 920,
+      "file": "shaaban-elsayad-yt305.mp3",
+      "bytes": 11046699
+    },
+    {
+      "id": "YT-306",
+      "title": "الحج والمؤمنون استديو",
+      "surahs": [
+        22,
+        23
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 1492,
+      "file": "shaaban-elsayad-yt306.mp3",
+      "bytes": 17905259
+    },
+    {
+      "id": "YT-307",
+      "title": "الحج والمؤمنون",
+      "surahs": [
+        22,
+        23
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1701,
+      "file": "shaaban-elsayad-yt307.mp3",
+      "bytes": 20413455
+    },
+    {
+      "id": "YT-308",
+      "title": "المؤمنون{هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ} فجر يوم الجمعه عام 1982",
+      "surahs": [
+        23
+      ],
+      "place": null,
+      "year": "1982",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1629,
+      "file": "shaaban-elsayad-yt308.mp3",
+      "bytes": 19545828
+    },
+    {
+      "id": "YT-313",
+      "title": "سورة النور تلاوة قصيرة من قرأن الفجر",
+      "surahs": [
+        24
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 583,
+      "file": "shaaban-elsayad-yt313.mp3",
+      "bytes": 7000165
+    },
+    {
+      "id": "YT-314",
+      "title": "مقطع رائع من سورة النور عام 1979",
+      "surahs": [
+        24
+      ],
+      "place": null,
+      "year": "1979",
+      "type": null,
+      "note": null,
+      "seconds": 780,
+      "file": "shaaban-elsayad-yt314.mp3",
+      "bytes": 9361753
+    },
+    {
+      "id": "YT-315",
+      "title": "النور(وَأَقْسَمُوا بِاللَّهِ جَهْدَ أَيْمَانِهِمْ ) مع التلاوة القصيرة من الاسراء",
+      "surahs": [
+        24,
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2381,
+      "file": "shaaban-elsayad-yt315.mp3",
+      "bytes": 28567417
+    },
+    {
+      "id": "YT-316",
+      "title": "مقطع رائع من سورة الفرقان من قصر عابدين 1981",
+      "surahs": [
+        25
+      ],
+      "place": "قصر عابدين",
+      "year": "1981",
+      "type": null,
+      "note": null,
+      "seconds": 326,
+      "file": "shaaban-elsayad-yt316.mp3",
+      "bytes": 3908357
+    },
+    {
+      "id": "YT-319",
+      "title": "الفرقان فجر(تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ) مع التلاوة القصيرة (الفرقان)",
+      "surahs": [
+        25
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2377,
+      "file": "shaaban-elsayad-yt319.mp3",
+      "bytes": 28520470
+    },
+    {
+      "id": "YT-321",
+      "title": "الفرقان { وَمَا أَرْسَلْنَاكَ إِلا مُبَشِّرًا وَنَذِيرًا } امسيه من سرس الليان",
+      "surahs": [
+        25
+      ],
+      "place": null,
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 1748,
+      "file": "shaaban-elsayad-yt321.mp3",
+      "bytes": 20977175
+    },
+    {
+      "id": "YT-322",
+      "title": "الفرقان من ناهيا",
+      "surahs": [
+        25
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3531,
+      "file": "shaaban-elsayad-yt322.mp3",
+      "bytes": 42374954
+    },
+    {
+      "id": "YT-323",
+      "title": "مقطع من سوره الفرقان",
+      "surahs": [
+        25
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 983,
+      "file": "shaaban-elsayad-yt323.mp3",
+      "bytes": 11792079
+    },
+    {
+      "id": "YT-324",
+      "title": "مقطع رائع من سوره الفرقان عام 1982",
+      "surahs": [
+        25
+      ],
+      "place": null,
+      "year": "1982",
+      "type": null,
+      "note": null,
+      "seconds": 660,
+      "file": "shaaban-elsayad-yt324.mp3",
+      "bytes": 7922942
+    },
+    {
+      "id": "YT-325",
+      "title": "الفرقان( صلاة عيد الفطر) من مسجد الغريب بالسويس",
+      "surahs": [
+        25
+      ],
+      "place": "مسجد الغريب بالسويس",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1166,
+      "file": "shaaban-elsayad-yt325.mp3",
+      "bytes": 13997742
+    },
+    {
+      "id": "YT-326",
+      "title": "سورة الفرقان من قصر عابدين (6 رمضان 1981)",
+      "surahs": [
+        25
+      ],
+      "place": "قصرعابدين *",
+      "year": "1981",
+      "type": null,
+      "note": null,
+      "seconds": 2494,
+      "file": "shaaban-elsayad-yt326.mp3",
+      "bytes": 29924426
+    },
+    {
+      "id": "YT-332",
+      "title": "مقطع رائع من سورة النمل عام 1980",
+      "surahs": [
+        27
+      ],
+      "place": null,
+      "year": "1980",
+      "type": null,
+      "note": null,
+      "seconds": 475,
+      "file": "shaaban-elsayad-yt332.mp3",
+      "bytes": 5705775
+    },
+    {
+      "id": "YT-333",
+      "title": "النمل {وَلَقَدْ آتَيْنَا دَاوُودَ وَسُلَيْمَانَ عِلْمًا} من المسجد الكبير بالكويت",
+      "surahs": [
+        27
+      ],
+      "place": "المسجد الكبير بالكويت",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1554,
+      "file": "shaaban-elsayad-yt333.mp3",
+      "bytes": 18644954
+    },
+    {
+      "id": "YT-334",
+      "title": "النمل {وَلَقَدْ آتَيْنَا دَاوُودَ وَسُلَيْمَانَ عِلْماً } استديو",
+      "surahs": [
+        27
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 3346,
+      "file": "shaaban-elsayad-yt334.mp3",
+      "bytes": 40156138
+    },
+    {
+      "id": "YT-335",
+      "title": "مقطع رائع من سورة القصص عام 1983",
+      "surahs": [
+        28
+      ],
+      "place": null,
+      "year": "1983",
+      "type": null,
+      "note": null,
+      "seconds": 860,
+      "file": "shaaban-elsayad-yt335.mp3",
+      "bytes": 10322865
+    },
+    {
+      "id": "YT-336",
+      "title": "مقطع رائع من اخر سورة القصص عام 1979",
+      "surahs": [
+        28
+      ],
+      "place": null,
+      "year": "1979",
+      "type": null,
+      "note": null,
+      "seconds": 775,
+      "file": "shaaban-elsayad-yt336.mp3",
+      "bytes": 9302144
+    },
+    {
+      "id": "YT-337",
+      "title": "القصص {وَأَحْسِن كَمَا أَحْسَنَ اللَّهُ إِلَيْكَ} فجرمن المرسى أبو العباس 1977",
+      "surahs": [
+        28
+      ],
+      "place": null,
+      "year": "1977",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1409,
+      "file": "shaaban-elsayad-yt337.mp3",
+      "bytes": 16905176
+    },
+    {
+      "id": "YT-338",
+      "title": "القصص {فَلَمَّا قَضَى مُوسَى الْأَجَلَ } فجر الحسين عام 1983",
+      "surahs": [
+        28
+      ],
+      "place": null,
+      "year": "1983",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1701,
+      "file": "shaaban-elsayad-yt338.mp3",
+      "bytes": 20410669
+    },
+    {
+      "id": "YT-339",
+      "title": "القصص {وَحَرَّمْنَا عَلَيْهِ الْمَرَاضِعَ} فجر من رحاب مسجد السيده زينب عام 1983",
+      "surahs": [
+        28
+      ],
+      "place": "مسجد السيده زينب",
+      "year": "1983",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1758,
+      "file": "shaaban-elsayad-yt339.mp3",
+      "bytes": 21102738
+    },
+    {
+      "id": "YT-343",
+      "title": "مقطع رائع من سور العنكبوت",
+      "surahs": [
+        29
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 380,
+      "file": "shaaban-elsayad-yt343.mp3",
+      "bytes": 4556582
+    },
+    {
+      "id": "YT-344",
+      "title": "العنكبوت {فَآمَنَ لَهُ لُوطٌ} فجر مع التلاوة القصيره من الانسان",
+      "surahs": [
+        29,
+        76
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2521,
+      "file": "shaaban-elsayad-yt344.mp3",
+      "bytes": 30254198
+    },
+    {
+      "id": "YT-345",
+      "title": "السجدة والاحزاب فجر",
+      "surahs": [
+        32,
+        33
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2184,
+      "file": "shaaban-elsayad-yt345.mp3",
+      "bytes": 26207719
+    },
+    {
+      "id": "YT-346",
+      "title": "الأحزاب صلاه جمعة من المسجد الكبير بقرية منشأه عصام - شبين الكوم 1988م",
+      "surahs": [
+        33
+      ],
+      "place": "المسجد الكبير بقرية منشأه عصام - شبين الكوم",
+      "year": "1988",
+      "type": "mosque",
+      "note": null,
+      "seconds": 1658,
+      "file": "shaaban-elsayad-yt346.mp3",
+      "bytes": 19899732
+    },
+    {
+      "id": "YT-347",
+      "title": "الاحزاب { لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ} من مسجد سلامة الراضى عام 1983",
+      "surahs": [
+        33
+      ],
+      "place": "مسجد سلامة الراضى",
+      "year": "1983",
+      "type": "mosque",
+      "note": null,
+      "seconds": 1631,
+      "file": "shaaban-elsayad-yt347.mp3",
+      "bytes": 19574055
+    },
+    {
+      "id": "YT-348",
+      "title": "سورة الاحزاب (امسية)",
+      "surahs": [
+        33
+      ],
+      "place": null,
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 1780,
+      "file": "shaaban-elsayad-yt348.mp3",
+      "bytes": 21357799
+    },
+    {
+      "id": "YT-350",
+      "title": "الاحزاب من بورسعيد",
+      "surahs": [
+        33
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1594,
+      "file": "shaaban-elsayad-yt350.mp3",
+      "bytes": 19131016
+    },
+    {
+      "id": "YT-351",
+      "title": "المجموعه الثالثه : الحلقه الأولى من سورة الأحزاب فى احتفال المولد النبوى",
+      "surahs": [
+        33
+      ],
+      "place": null,
+      "year": null,
+      "type": "hafla",
+      "note": null,
+      "seconds": 1248,
+      "file": "shaaban-elsayad-yt351.mp3",
+      "bytes": 14975239
+    },
+    {
+      "id": "YT-353",
+      "title": "«إنمايريد الله ليذهب عنكم الرجس أهل البيت» مقطع روعة من سورة الأحزاب",
+      "surahs": [
+        33
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 615,
+      "file": "shaaban-elsayad-yt353.mp3",
+      "bytes": 7381822
+    },
+    {
+      "id": "YT-354",
+      "title": "الأحزاب من استوديوهات التليفزيون المصري",
+      "surahs": [
+        33
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 315,
+      "file": "shaaban-elsayad-yt354.mp3",
+      "bytes": 3784868
+    },
+    {
+      "id": "YT-355",
+      "title": "الاحزاب {تُرْجِي مَن تَشَاء} فجر مع التلاوة القصيرة من سورة الاسراء",
+      "surahs": [
+        33,
+        17
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2709,
+      "file": "shaaban-elsayad-yt355.mp3",
+      "bytes": 32508381
+    },
+    {
+      "id": "YT-357",
+      "title": "الاحزاب والاعلى من جزي - منوف",
+      "surahs": [
+        33,
+        87
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1868,
+      "file": "shaaban-elsayad-yt357.mp3",
+      "bytes": 22412431
+    },
+    {
+      "id": "YT-358",
+      "title": "الاحزاب والنصر",
+      "surahs": [
+        33,
+        110
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1179,
+      "file": "shaaban-elsayad-yt358.mp3",
+      "bytes": 14143397
+    },
+    {
+      "id": "YT-361",
+      "title": "مقطع رائع من سورة سبأ",
+      "surahs": [
+        34
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 229,
+      "file": "shaaban-elsayad-yt361.mp3",
+      "bytes": 2754439
+    },
+    {
+      "id": "YT-362",
+      "title": "المجموعة الثالثة : الحلقة الثالثة من سوره سبأ فجر من مسجد الحسين عام 1985",
+      "surahs": [
+        34
+      ],
+      "place": "مسجد الحسين",
+      "year": "1985",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1716,
+      "file": "shaaban-elsayad-yt362.mp3",
+      "bytes": 20589692
+    },
+    {
+      "id": "YT-363",
+      "title": "المجموعة الثالثة : حلقة (5) من سورة سبأ فجر",
+      "surahs": [
+        34
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1640,
+      "file": "shaaban-elsayad-yt363.mp3",
+      "bytes": 19684285
+    },
+    {
+      "id": "YT-364",
+      "title": "سبأ وفاطر فجر",
+      "surahs": [
+        34,
+        35
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1975,
+      "file": "shaaban-elsayad-yt364.mp3",
+      "bytes": 23695483
+    },
+    {
+      "id": "YT-366",
+      "title": "فاطر (1-35) من قناة المجد",
+      "surahs": [
+        35
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2440,
+      "file": "shaaban-elsayad-yt366.mp3",
+      "bytes": 29276935
+    },
+    {
+      "id": "YT-367",
+      "title": "فاطر والاعلى من مسجد الشيخ الطبلاوى من أخر ماقرأ",
+      "surahs": [
+        35,
+        87
+      ],
+      "place": "مسجد",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1776,
+      "file": "shaaban-elsayad-yt367.mp3",
+      "bytes": 21313757
+    },
+    {
+      "id": "YT-369",
+      "title": "سورة يس",
+      "surahs": [
+        36
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3149,
+      "file": "shaaban-elsayad-yt369.mp3",
+      "bytes": 37791197
+    },
+    {
+      "id": "YT-373",
+      "title": "من سوره ص",
+      "surahs": [
+        38
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 365,
+      "file": "shaaban-elsayad-yt373.mp3",
+      "bytes": 4384791
+    },
+    {
+      "id": "YT-374",
+      "title": "ص والزمر وقصار السور من اشمون - منوفية",
+      "surahs": [
+        38,
+        39
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2529,
+      "file": "shaaban-elsayad-yt374.mp3",
+      "bytes": 30352313
+    },
+    {
+      "id": "YT-375",
+      "title": "سورة الزمرالايات (32-53)",
+      "surahs": [
+        39
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1493,
+      "file": "shaaban-elsayad-yt375.mp3",
+      "bytes": 17912565
+    },
+    {
+      "id": "YT-376",
+      "title": "سورة الزمر {وَإِذَا مَسَّ الْإِنسَانَ ضُرٌّ} فجر",
+      "surahs": [
+        39
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1737,
+      "file": "shaaban-elsayad-yt376.mp3",
+      "bytes": 20845434
+    },
+    {
+      "id": "YT-378",
+      "title": "الزمر {فَمَنْ أَظْلَمُ مِمَّن كَذَبَ عَلَى اللَّهِ} فجر",
+      "surahs": [
+        39
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1612,
+      "file": "shaaban-elsayad-yt378.mp3",
+      "bytes": 19348317
+    },
+    {
+      "id": "YT-381",
+      "title": "مقطع رائع من سورة غافر عام 1979",
+      "surahs": [
+        40
+      ],
+      "place": null,
+      "year": "1979",
+      "type": null,
+      "note": null,
+      "seconds": 755,
+      "file": "shaaban-elsayad-yt381.mp3",
+      "bytes": 9061943
+    },
+    {
+      "id": "YT-382",
+      "title": "غافر {اللَّهُ الَّذِي جَعَلَ لَكُمُ اللَّيْلَ لِتَسْكُنُوا فِيهِ} استديو",
+      "surahs": [
+        40
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 265,
+      "file": "shaaban-elsayad-yt382.mp3",
+      "bytes": 3183945
+    },
+    {
+      "id": "YT-383",
+      "title": "سورتى غافر وفصلت (فجر) مع التلاوة القصيرة من سورة الاحزاب",
+      "surahs": [
+        40,
+        41,
+        33
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2390,
+      "file": "shaaban-elsayad-yt383.mp3",
+      "bytes": 28677674
+    },
+    {
+      "id": "YT-384",
+      "title": "مقطع رائع من سورة فصلت",
+      "surahs": [
+        41
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 476,
+      "file": "shaaban-elsayad-yt384.mp3",
+      "bytes": 5708576
+    },
+    {
+      "id": "YT-386",
+      "title": "فصلت فجر مع التلاوة القصيرة من سورة المزمل",
+      "surahs": [
+        41,
+        73
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2101,
+      "file": "shaaban-elsayad-yt386.mp3",
+      "bytes": 25213008
+    },
+    {
+      "id": "YT-388",
+      "title": "سورة الشورى (استوديو)",
+      "surahs": [
+        42
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 2251,
+      "file": "shaaban-elsayad-yt388.mp3",
+      "bytes": 27008829
+    },
+    {
+      "id": "YT-390",
+      "title": "الشورى {وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ اللَّهُ} تلاوة قصيره فجر",
+      "surahs": [
+        42
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 257,
+      "file": "shaaban-elsayad-yt390.mp3",
+      "bytes": 3082730
+    },
+    {
+      "id": "YT-391",
+      "title": "الشورى {شَرَعَ لَكُم مِّنَ الدِّينِ} فجر عام 1988",
+      "surahs": [
+        42
+      ],
+      "place": null,
+      "year": "1988",
+      "type": "fajr",
+      "note": null,
+      "seconds": 1666,
+      "file": "shaaban-elsayad-yt391.mp3",
+      "bytes": 19995047
+    },
+    {
+      "id": "YT-392",
+      "title": "مقطع من سورة الشورى فجر فى عام 1988 للصوت الخاشع الباكى",
+      "surahs": [
+        42
+      ],
+      "place": null,
+      "year": "1988",
+      "type": "fajr",
+      "note": null,
+      "seconds": 660,
+      "file": "shaaban-elsayad-yt392.mp3",
+      "bytes": 7922976
+    },
+    {
+      "id": "YT-395",
+      "title": "الجاثية{اللَّهُ الَّذِي سخَّرَ لَكُمُ الْبَحْرَ لِتَجْرِيَ الْفُلْكُ}فجر",
+      "surahs": [
+        45
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1800,
+      "file": "shaaban-elsayad-yt395.mp3",
+      "bytes": 21597808
+    },
+    {
+      "id": "YT-396",
+      "title": "اخر الجاثية تلاوة قصيرة",
+      "surahs": [
+        45
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 458,
+      "file": "shaaban-elsayad-yt396.mp3",
+      "bytes": 5499495
+    },
+    {
+      "id": "YT-397",
+      "title": "اول الاحقاف فجر من مسجد الحسين",
+      "surahs": [
+        46
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1806,
+      "file": "shaaban-elsayad-yt397.mp3",
+      "bytes": 21671105
+    },
+    {
+      "id": "YT-398",
+      "title": "من سورة محمد من التليفزيون المصرى",
+      "surahs": [
+        47
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 347,
+      "file": "shaaban-elsayad-yt398.mp3",
+      "bytes": 4170582
+    },
+    {
+      "id": "YT-399",
+      "title": "الفتح { إِنَّا فَتَحْنَا لَكَ فَتْحاً مُّبِيناً}",
+      "surahs": [
+        48
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 614,
+      "file": "shaaban-elsayad-yt399.mp3",
+      "bytes": 7365310
+    },
+    {
+      "id": "YT-403",
+      "title": "اخرالفتح تلاوة قصيره فجر من مسجد الشعرانى",
+      "surahs": [
+        48
+      ],
+      "place": "مسجد الشعرانى",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 278,
+      "file": "shaaban-elsayad-yt403.mp3",
+      "bytes": 3341605
+    },
+    {
+      "id": "YT-404",
+      "title": "الفتح {هُوَ الَّذِي أَرْسَلَ رَسُولَهُ بِالْهُدَى} تلاوة قصيرة فجر",
+      "surahs": [
+        48
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 404,
+      "file": "shaaban-elsayad-yt404.mp3",
+      "bytes": 4849142
+    },
+    {
+      "id": "YT-405",
+      "title": "الفتح {هُوَ الَّذِي أَرْسَلَ رَسُولَهُ بِالْهُدَىٰ} تلاوه قصيره فجر",
+      "surahs": [
+        48
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 325,
+      "file": "shaaban-elsayad-yt405.mp3",
+      "bytes": 3895553
+    },
+    {
+      "id": "YT-406",
+      "title": "الفتح والقمر والرحمن",
+      "surahs": [
+        48,
+        54,
+        55
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1672,
+      "file": "shaaban-elsayad-yt406.mp3",
+      "bytes": 20066121
+    },
+    {
+      "id": "YT-408",
+      "title": "الفتح والحشر والطارق والبلد من تليفزيون ايران",
+      "surahs": [
+        48,
+        59,
+        86,
+        90
+      ],
+      "place": "إيران",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2130,
+      "file": "shaaban-elsayad-yt408.mp3",
+      "bytes": 25561890
+    },
+    {
+      "id": "YT-409",
+      "title": "الفتح والنازعات والشمس",
+      "surahs": [
+        48,
+        79,
+        91
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1487,
+      "file": "shaaban-elsayad-yt409.mp3",
+      "bytes": 17846426
+    },
+    {
+      "id": "YT-410",
+      "title": "الفتح والنازعات والعلق من طهواى - اشمون",
+      "surahs": [
+        48,
+        79,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2318,
+      "file": "shaaban-elsayad-yt410.mp3",
+      "bytes": 27811961
+    },
+    {
+      "id": "YT-411",
+      "title": "الفتح والنازعات قراءن جمعة عام 1982",
+      "surahs": [
+        48,
+        79
+      ],
+      "place": null,
+      "year": "1982",
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1546,
+      "file": "shaaban-elsayad-yt411.mp3",
+      "bytes": 18553632
+    },
+    {
+      "id": "YT-412",
+      "title": "الفتح والطارق من مسجد الحسين فى 20 ذى القعده عام 1981",
+      "surahs": [
+        48,
+        86
+      ],
+      "place": "مسجد الحسين فى",
+      "year": "1981",
+      "type": "mosque",
+      "note": null,
+      "seconds": 1313,
+      "file": "shaaban-elsayad-yt412.mp3",
+      "bytes": 15757117
+    },
+    {
+      "id": "YT-413",
+      "title": "الحجرات {يَا أَيُّهَا الَّذِينَ آَمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ}",
+      "surahs": [
+        49
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 372,
+      "file": "shaaban-elsayad-yt413.mp3",
+      "bytes": 4464201
+    },
+    {
+      "id": "YT-414",
+      "title": "الحجرات {يَا أَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَر} استديو",
+      "surahs": [
+        49
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 259,
+      "file": "shaaban-elsayad-yt414.mp3",
+      "bytes": 3106878
+    },
+    {
+      "id": "YT-415",
+      "title": "سورة ق",
+      "surahs": [
+        50
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 678,
+      "file": "shaaban-elsayad-yt415.mp3",
+      "bytes": 8132606
+    },
+    {
+      "id": "YT-416",
+      "title": "سورتى ق والذاريات",
+      "surahs": [
+        50,
+        51
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1216,
+      "file": "shaaban-elsayad-yt416.mp3",
+      "bytes": 14589783
+    },
+    {
+      "id": "YT-417",
+      "title": "ق والذاريات {وَأُزْلِفَتِ الْجَنَّةُ لِلْمُتَّقِينَ غَيْرَ بَعِيدٍ} من سلامون",
+      "surahs": [
+        50,
+        51
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 2422,
+      "file": "shaaban-elsayad-yt417.mp3",
+      "bytes": 29064030
+    },
+    {
+      "id": "YT-418",
+      "title": "ق والحشر والحاقه والعلق قبل الاذاعه",
+      "surahs": [
+        50,
+        59,
+        69,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1842,
+      "file": "shaaban-elsayad-yt418.mp3",
+      "bytes": 22100856
+    },
+    {
+      "id": "YT-419",
+      "title": "مقطع رائع من سورة الذاريات عام 1974",
+      "surahs": [
+        51
+      ],
+      "place": null,
+      "year": "1974",
+      "type": null,
+      "note": null,
+      "seconds": 653,
+      "file": "shaaban-elsayad-yt419.mp3",
+      "bytes": 7831730
+    },
+    {
+      "id": "YT-420",
+      "title": "اول النجم تلاوة قصيرة (فجر)",
+      "surahs": [
+        53
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 444,
+      "file": "shaaban-elsayad-yt420.mp3",
+      "bytes": 5327719
+    },
+    {
+      "id": "YT-422",
+      "title": "النجم والقصار (قران جمعه) من مسجد ناصر ببنها",
+      "surahs": [
+        53
+      ],
+      "place": "مسجد ناصر ببنها",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1179,
+      "file": "shaaban-elsayad-yt422.mp3",
+      "bytes": 14152853
+    },
+    {
+      "id": "YT-423",
+      "title": "مقطع رائع من سوره النجم",
+      "surahs": [
+        53
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 463,
+      "file": "shaaban-elsayad-yt423.mp3",
+      "bytes": 5552077
+    },
+    {
+      "id": "YT-425",
+      "title": "النجم والقمر والنازعات (أمسية) من مسجد السادات - دكرنس عام 75",
+      "surahs": [
+        53,
+        54,
+        79
+      ],
+      "place": "مسجد السادات - دكرنس",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 2268,
+      "file": "shaaban-elsayad-yt425.mp3",
+      "bytes": 27212046
+    },
+    {
+      "id": "YT-427",
+      "title": "النجم والقمر من ابو حلاوة",
+      "surahs": [
+        53,
+        54
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1384,
+      "file": "shaaban-elsayad-yt427.mp3",
+      "bytes": 16606961
+    },
+    {
+      "id": "YT-428",
+      "title": "النجم والقمر صلاه عيد من رحاب مسجد الحسين",
+      "surahs": [
+        53,
+        54
+      ],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 2142,
+      "file": "shaaban-elsayad-yt428.mp3",
+      "bytes": 25707018
+    },
+    {
+      "id": "YT-429",
+      "title": "النجم والقمر من ايران فى عام 1991",
+      "surahs": [
+        53,
+        54
+      ],
+      "place": "إيران فى",
+      "year": "1991",
+      "type": null,
+      "note": null,
+      "seconds": 2624,
+      "file": "shaaban-elsayad-yt429.mp3",
+      "bytes": 31493644
+    },
+    {
+      "id": "YT-431",
+      "title": "مقطع روعة من سورتى النجم والقمر عام 1975",
+      "surahs": [
+        53,
+        54
+      ],
+      "place": null,
+      "year": "1975",
+      "type": null,
+      "note": null,
+      "seconds": 1522,
+      "file": "shaaban-elsayad-yt431.mp3",
+      "bytes": 18262122
+    },
+    {
+      "id": "YT-433",
+      "title": "النجم والنازعات والفجروالعلق من شوشاى",
+      "surahs": [
+        53,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2199,
+      "file": "shaaban-elsayad-yt433.mp3",
+      "bytes": 26384733
+    },
+    {
+      "id": "YT-434",
+      "title": "النجم والنازعات والفجر والعلق من شوشاي-أشمون",
+      "surahs": [
+        53,
+        79,
+        89,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2034,
+      "file": "shaaban-elsayad-yt434.mp3",
+      "bytes": 24414634
+    },
+    {
+      "id": "YT-435",
+      "title": "القمر والرحمن والنازعات والشمس والعلق",
+      "surahs": [
+        54,
+        55,
+        79,
+        91,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 903,
+      "file": "shaaban-elsayad-yt435.mp3",
+      "bytes": 10831950
+    },
+    {
+      "id": "YT-437",
+      "title": "الرحمن والواقعة",
+      "surahs": [
+        55,
+        56
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1715,
+      "file": "shaaban-elsayad-yt437.mp3",
+      "bytes": 20578302
+    },
+    {
+      "id": "YT-438",
+      "title": "مقطع رائع من سورة الحديد",
+      "surahs": [
+        57
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 331,
+      "file": "shaaban-elsayad-yt438.mp3",
+      "bytes": 3975279
+    },
+    {
+      "id": "YT-439",
+      "title": "سورة الحديد تلاوة قصيرة (فجر)",
+      "surahs": [
+        57
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 535,
+      "file": "shaaban-elsayad-yt439.mp3",
+      "bytes": 6423298
+    },
+    {
+      "id": "YT-442",
+      "title": "المجادلة{إِنَّ الَّذِينَ يُحَادُّونَ اللَّهَ وَرَسُولَهُ}",
+      "surahs": [
+        58
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 291,
+      "file": "shaaban-elsayad-yt442.mp3",
+      "bytes": 3487427
+    },
+    {
+      "id": "YT-443",
+      "title": "المجادلة {يَا أَيُّهَا الَّذِينَ آَمَنُوا إِذَا تَنَاجَيْتُمْ} استديو",
+      "surahs": [
+        58
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 361,
+      "file": "shaaban-elsayad-yt443.mp3",
+      "bytes": 4328184
+    },
+    {
+      "id": "YT-444",
+      "title": "سورة المجادلة والحشر (فجر) مع التلاوة القصيرة (الحشر والعلق)",
+      "surahs": [
+        58,
+        59
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 3088,
+      "file": "shaaban-elsayad-yt444.mp3",
+      "bytes": 37051892
+    },
+    {
+      "id": "YT-446",
+      "title": "مقطع من سورة الحشر",
+      "surahs": [
+        59
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 278,
+      "file": "shaaban-elsayad-yt446.mp3",
+      "bytes": 3338745
+    },
+    {
+      "id": "YT-447",
+      "title": "الحشر والحاقة قبل الاذاعة",
+      "surahs": [
+        59,
+        69
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1552,
+      "file": "shaaban-elsayad-yt447.mp3",
+      "bytes": 18626657
+    },
+    {
+      "id": "YT-450",
+      "title": "مقطع رائع جدا من سورة التغابن",
+      "surahs": [
+        64
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 532,
+      "file": "shaaban-elsayad-yt450.mp3",
+      "bytes": 6386424
+    },
+    {
+      "id": "YT-451",
+      "title": "سورتى الطلاق والتحريم (استديو)",
+      "surahs": [
+        65,
+        66
+      ],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 866,
+      "file": "shaaban-elsayad-yt451.mp3",
+      "bytes": 10389009
+    },
+    {
+      "id": "YT-452",
+      "title": "الطلاق والتحريم فجر",
+      "surahs": [
+        65,
+        66
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 2052,
+      "file": "shaaban-elsayad-yt452.mp3",
+      "bytes": 24626170
+    },
+    {
+      "id": "YT-454",
+      "title": "التحريم (قرأن جمعه) من مسجد التليفزيون مع الأذان عام 80",
+      "surahs": [
+        66
+      ],
+      "place": "مسجد التليفزيون مع الأذان",
+      "year": null,
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1838,
+      "file": "shaaban-elsayad-yt454.mp3",
+      "bytes": 22060042
+    },
+    {
+      "id": "YT-456",
+      "title": "القلم والحاقه فجر من مسجد الامام الحسين",
+      "surahs": [
+        68,
+        69
+      ],
+      "place": "مسجد الامام الحسين",
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1708,
+      "file": "shaaban-elsayad-yt456.mp3",
+      "bytes": 20501542
+    },
+    {
+      "id": "YT-457",
+      "title": "مقطع رائع من سوره الحاقه",
+      "surahs": [
+        69
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 145,
+      "file": "shaaban-elsayad-yt457.mp3",
+      "bytes": 1742248
+    },
+    {
+      "id": "YT-458",
+      "title": "مقطع رائع من سورة المعارج عام 1978",
+      "surahs": [
+        70
+      ],
+      "place": null,
+      "year": "1978",
+      "type": null,
+      "note": null,
+      "seconds": 310,
+      "file": "shaaban-elsayad-yt458.mp3",
+      "bytes": 3722141
+    },
+    {
+      "id": "YT-460",
+      "title": "سوره نوح قرأن جمعه فى السبعينيات",
+      "surahs": [
+        71
+      ],
+      "place": null,
+      "year": null,
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1750,
+      "file": "shaaban-elsayad-yt460.mp3",
+      "bytes": 21004095
+    },
+    {
+      "id": "YT-464",
+      "title": "سورة الانسان فجر عام 1981",
+      "surahs": [
+        76
+      ],
+      "place": null,
+      "year": "1981",
+      "type": "fajr",
+      "note": null,
+      "seconds": 2374,
+      "file": "shaaban-elsayad-yt464.mp3",
+      "bytes": 28489261
+    },
+    {
+      "id": "YT-465",
+      "title": "سورة الانسان من شبين الكوم",
+      "surahs": [
+        76
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1512,
+      "file": "shaaban-elsayad-yt465.mp3",
+      "bytes": 18147363
+    },
+    {
+      "id": "YT-466",
+      "title": "الانسان من كفر الدوار",
+      "surahs": [
+        76
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3318,
+      "file": "shaaban-elsayad-yt466.mp3",
+      "bytes": 39811223
+    },
+    {
+      "id": "YT-470",
+      "title": "الانسان والنازعات والعلق من نوب طريف",
+      "surahs": [
+        76,
+        79,
+        96
+      ],
+      "place": "نوب طريف",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3341,
+      "file": "shaaban-elsayad-yt470.mp3",
+      "bytes": 40097449
+    },
+    {
+      "id": "YT-471",
+      "title": "الانسان والنازعات من كفر عشما",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3390,
+      "file": "shaaban-elsayad-yt471.mp3",
+      "bytes": 40684877
+    },
+    {
+      "id": "YT-472",
+      "title": "الانسان والنازعات من سلامون",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2092,
+      "file": "shaaban-elsayad-yt472.mp3",
+      "bytes": 25110454
+    },
+    {
+      "id": "YT-473",
+      "title": "الانسان والنازعات والبلد من سلامون",
+      "surahs": [
+        76,
+        79,
+        90
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2405,
+      "file": "shaaban-elsayad-yt473.mp3",
+      "bytes": 28861667
+    },
+    {
+      "id": "YT-474",
+      "title": "الانسان والنازعات من طوخ",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2376,
+      "file": "shaaban-elsayad-yt474.mp3",
+      "bytes": 28510658
+    },
+    {
+      "id": "YT-475",
+      "title": "الانسان والنازعات من سيدى شبل",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1637,
+      "file": "shaaban-elsayad-yt475.mp3",
+      "bytes": 19641051
+    },
+    {
+      "id": "YT-476",
+      "title": "الإنسان والنازعات من المسجدالكبير بالكويت",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": "المسجدالكبير بالكويت",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1134,
+      "file": "shaaban-elsayad-yt476.mp3",
+      "bytes": 13606609
+    },
+    {
+      "id": "YT-477",
+      "title": "الانسان والنازعات والبلد من صراوة - اشمون",
+      "surahs": [
+        76,
+        79,
+        90
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3029,
+      "file": "shaaban-elsayad-yt477.mp3",
+      "bytes": 36345855
+    },
+    {
+      "id": "YT-478",
+      "title": "الانسان والنازعات من شربين",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3400,
+      "file": "shaaban-elsayad-yt478.mp3",
+      "bytes": 40802110
+    },
+    {
+      "id": "YT-479",
+      "title": "الانسان والنازعات من الصعيد",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 2855,
+      "file": "shaaban-elsayad-yt479.mp3",
+      "bytes": 34258752
+    },
+    {
+      "id": "YT-480",
+      "title": "الانسان والنازعات والفجر من بحرى",
+      "surahs": [
+        76,
+        79,
+        89
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 3482,
+      "file": "shaaban-elsayad-yt480.mp3",
+      "bytes": 41787103
+    },
+    {
+      "id": "YT-481",
+      "title": "الانسان والنازعات من الباجور",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 3024,
+      "file": "shaaban-elsayad-yt481.mp3",
+      "bytes": 36286008
+    },
+    {
+      "id": "YT-482",
+      "title": "الانسان والنازعات من السلمانيه",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2097,
+      "file": "shaaban-elsayad-yt482.mp3",
+      "bytes": 25163757
+    },
+    {
+      "id": "YT-483",
+      "title": "الإنسان والنازعات",
+      "surahs": [
+        76,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2505,
+      "file": "shaaban-elsayad-yt483.mp3",
+      "bytes": 30066340
+    },
+    {
+      "id": "YT-485",
+      "title": "الإنسان والطارق من قصر عابدين فى 28 رمضان 1981",
+      "surahs": [
+        76,
+        86
+      ],
+      "place": "قصر عابدين فى",
+      "year": "1981",
+      "type": null,
+      "note": null,
+      "seconds": 2188,
+      "file": "shaaban-elsayad-yt485.mp3",
+      "bytes": 26259376
+    },
+    {
+      "id": "YT-486",
+      "title": "الانسان والاعلى (قرآن جمعة)",
+      "surahs": [
+        76,
+        87
+      ],
+      "place": null,
+      "year": null,
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1446,
+      "file": "shaaban-elsayad-yt486.mp3",
+      "bytes": 17351152
+    },
+    {
+      "id": "YT-487",
+      "title": "الانسان والنصر",
+      "surahs": [
+        76,
+        110
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1412,
+      "file": "shaaban-elsayad-yt487.mp3",
+      "bytes": 16949889
+    },
+    {
+      "id": "YT-491",
+      "title": "النبأ والنازعات",
+      "surahs": [
+        78,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2545,
+      "file": "shaaban-elsayad-yt491.mp3",
+      "bytes": 30535341
+    },
+    {
+      "id": "YT-492",
+      "title": "النبأ والنازعات والعلق",
+      "surahs": [
+        78,
+        79,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1763,
+      "file": "shaaban-elsayad-yt492.mp3",
+      "bytes": 21152901
+    },
+    {
+      "id": "YT-493",
+      "title": "النبا والنازعات من ميت غراب السنبلاوين - دقهليه",
+      "surahs": [
+        78,
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1140,
+      "file": "shaaban-elsayad-yt493.mp3",
+      "bytes": 13677014
+    },
+    {
+      "id": "YT-494",
+      "title": "النبا والنازعات والعلق من سلامون الشهداء",
+      "surahs": [
+        78,
+        79,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 2557,
+      "file": "shaaban-elsayad-yt494.mp3",
+      "bytes": 30680836
+    },
+    {
+      "id": "YT-495",
+      "title": "النبا والنازعات والبلد (صلاه جمعه ) من مسجد الشعرانى",
+      "surahs": [
+        78,
+        79,
+        90
+      ],
+      "place": "مسجد الشعرانى",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1690,
+      "file": "shaaban-elsayad-yt495.mp3",
+      "bytes": 20286785
+    },
+    {
+      "id": "YT-498",
+      "title": "المجموعة الثالثة :حلقة (4) من النبأ والنازعات والتكوير والكوثر (صلاة جمعة)",
+      "surahs": [
+        78,
+        79,
+        81,
+        108
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1975,
+      "file": "shaaban-elsayad-yt498.mp3",
+      "bytes": 23706826
+    },
+    {
+      "id": "YT-500",
+      "title": "مقطع رائع من سورة النازعات",
+      "surahs": [
+        79
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 270,
+      "file": "shaaban-elsayad-yt500.mp3",
+      "bytes": 3240949
+    },
+    {
+      "id": "YT-504",
+      "title": "المجموعة الثالثة : حلقة (11) من البروج والطارق والبلد عزاء من جزي - منوف",
+      "surahs": [
+        85,
+        86,
+        90
+      ],
+      "place": null,
+      "year": null,
+      "type": "azaa",
+      "note": null,
+      "seconds": 1655,
+      "file": "shaaban-elsayad-yt504.mp3",
+      "bytes": 19864320
+    },
+    {
+      "id": "YT-505",
+      "title": "الاعلى وقصار السور (صلاة عيد)",
+      "surahs": [
+        87
+      ],
+      "place": null,
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 1868,
+      "file": "shaaban-elsayad-yt505.mp3",
+      "bytes": 22412745
+    },
+    {
+      "id": "YT-506",
+      "title": "مقطع رائع من أخر سورة الفجر من احدى تلاوات العزاء عام 1979",
+      "surahs": [
+        89
+      ],
+      "place": null,
+      "year": "1979",
+      "type": "azaa",
+      "note": null,
+      "seconds": 502,
+      "file": "shaaban-elsayad-yt506.mp3",
+      "bytes": 6023983
+    },
+    {
+      "id": "YT-507",
+      "title": "مقطع خاشع ومؤثر من سورتى الفجر والبلد عام 1986",
+      "surahs": [
+        89,
+        90
+      ],
+      "place": null,
+      "year": "1986",
+      "type": "fajr",
+      "note": null,
+      "seconds": 760,
+      "file": "shaaban-elsayad-yt507.mp3",
+      "bytes": 9118419
+    },
+    {
+      "id": "YT-508",
+      "title": "الشمس تلاوة قصيره فجر",
+      "surahs": [
+        91
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 524,
+      "file": "shaaban-elsayad-yt508.mp3",
+      "bytes": 6284105
+    },
+    {
+      "id": "YT-509",
+      "title": "الإخلاص والفلق تلاوة قصيرة فجر",
+      "surahs": [
+        112,
+        113
+      ],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 233,
+      "file": "shaaban-elsayad-yt509.mp3",
+      "bytes": 2792073
+    },
+    {
+      "id": "YT-510",
+      "title": "حوار سيدنا موسى مع ربه",
+      "surahs": [],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1610,
+      "file": "shaaban-elsayad-yt510.mp3",
+      "bytes": 19317563
+    },
+    {
+      "id": "YT-511",
+      "title": "الأذان",
+      "surahs": [],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 264,
+      "file": "shaaban-elsayad-yt511.mp3",
+      "bytes": 3170078
+    },
+    {
+      "id": "YT-512",
+      "title": "قصار السور والاذان (صلاة جمعة) من مسجد التليفزيون",
+      "surahs": [],
+      "place": "مسجد التليفزيون",
+      "year": null,
+      "type": "jumaa",
+      "note": null,
+      "seconds": 1789,
+      "file": "shaaban-elsayad-yt512.mp3",
+      "bytes": 21463548
+    },
+    {
+      "id": "YT-513",
+      "title": "قصار السور (فجر)",
+      "surahs": [],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 1688,
+      "file": "shaaban-elsayad-yt513.mp3",
+      "bytes": 20252917
+    },
+    {
+      "id": "YT-514",
+      "title": "مقطع وهو يؤم المصلين فى مسجد الحسين",
+      "surahs": [],
+      "place": "مسجد الحسين",
+      "year": null,
+      "type": "mosque",
+      "note": null,
+      "seconds": 391,
+      "file": "shaaban-elsayad-yt514.mp3",
+      "bytes": 4696422
+    },
+    {
+      "id": "YT-515",
+      "title": "قصار السور من تليفزيون ايران",
+      "surahs": [],
+      "place": "إيران",
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1556,
+      "file": "shaaban-elsayad-yt515.mp3",
+      "bytes": 18676823
+    },
+    {
+      "id": "YT-517",
+      "title": "«ويطوف عليهم ولدان مخلدون» مقطع رائع",
+      "surahs": [],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 869,
+      "file": "shaaban-elsayad-yt517.mp3",
+      "bytes": 10425688
+    },
+    {
+      "id": "YT-518",
+      "title": "المجموعة الثالثه:حلقه (15) يوسف {اذْهَبُوا بِقَمِيصِي هَٰذَا}تلاوه قصيره فجر",
+      "surahs": [],
+      "place": null,
+      "year": null,
+      "type": "fajr",
+      "note": null,
+      "seconds": 682,
+      "file": "shaaban-elsayad-yt518.mp3",
+      "bytes": 8180693
+    },
+    {
+      "id": "YT-519",
+      "title": "المجموعة الثالثة : حلقة (18) الحج من ايران عام 1991 (التلاوة كاملة )",
+      "surahs": [],
+      "place": "إيران",
+      "year": "1991",
+      "type": null,
+      "note": null,
+      "seconds": 1866,
+      "file": "shaaban-elsayad-yt519.mp3",
+      "bytes": 22393371
+    },
+    {
+      "id": "YT-520",
+      "title": "قصار السور استديو",
+      "surahs": [],
+      "place": null,
+      "year": null,
+      "type": "studio",
+      "note": null,
+      "seconds": 1447,
+      "file": "shaaban-elsayad-yt520.mp3",
+      "bytes": 17364099
+    },
+    {
+      "id": "YTX-003",
+      "title": "الكهف والنازعات والعلق",
+      "surahs": [
+        18,
+        79,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1654,
+      "file": "shaaban-elsayad-ytx003.mp3",
+      "bytes": 19844480
+    },
+    {
+      "id": "YTX-006",
+      "title": "سورة الاسراء الآيات (1-16) والعلق",
+      "surahs": [
+        17,
+        96
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1773,
+      "file": "shaaban-elsayad-ytx006.mp3",
+      "bytes": 21272661
+    },
+    {
+      "id": "YTX-010",
+      "title": "سورة البقرة",
+      "surahs": [
+        2
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1848,
+      "file": "shaaban-elsayad-ytx010.mp3",
+      "bytes": 22171960
+    },
+    {
+      "id": "YTX-011",
+      "title": "سورة التحريم الآيات (1-11)",
+      "surahs": [
+        66
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1638,
+      "file": "shaaban-elsayad-ytx011.mp3",
+      "bytes": 19654832
+    },
+    {
+      "id": "YTX-012",
+      "title": "سورة الحج الآيات (56-69)",
+      "surahs": [
+        22
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1798,
+      "file": "shaaban-elsayad-ytx012.mp3",
+      "bytes": 21580137
+    },
+    {
+      "id": "YTX-013",
+      "title": "سورة الحديد الآيات (16-29)",
+      "surahs": [
+        57
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1757,
+      "file": "shaaban-elsayad-ytx013.mp3",
+      "bytes": 21080173
+    },
+    {
+      "id": "YTX-016",
+      "title": "سورة النساء الآيات (1-11)",
+      "surahs": [
+        4
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1539,
+      "file": "shaaban-elsayad-ytx016.mp3",
+      "bytes": 18463960
+    },
+    {
+      "id": "YTX-019",
+      "title": "سورة غافر الآيات (21-40)",
+      "surahs": [
+        40
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1678,
+      "file": "shaaban-elsayad-ytx019.mp3",
+      "bytes": 20133181
+    },
+    {
+      "id": "YTX-020",
+      "title": "سورة فصلت الآيات (18-46)",
+      "surahs": [
+        41
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1904,
+      "file": "shaaban-elsayad-ytx020.mp3",
+      "bytes": 22844692
+    },
+    {
+      "id": "YTX-023",
+      "title": "سورتي الاحزاب والشمس",
+      "surahs": [
+        33,
+        91
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 919,
+      "file": "shaaban-elsayad-ytx023.mp3",
+      "bytes": 11034153
+    },
+    {
+      "id": "YTX-025",
+      "title": "سورتي الدخان الآيات (17-59) والجاثية الآيات (1-10)",
+      "surahs": [
+        44,
+        45
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1849,
+      "file": "shaaban-elsayad-ytx025.mp3",
+      "bytes": 22184116
+    },
+    {
+      "id": "YTX-027",
+      "title": "سورتي المجادلة الآيات (14-22) والحشر الآيات (1-10)",
+      "surahs": [
+        58,
+        59
+      ],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1830,
+      "file": "shaaban-elsayad-ytx027.mp3",
+      "bytes": 21956308
+    },
+    {
+      "id": "YTX-028",
+      "title": "قصار السور",
+      "surahs": [],
+      "place": null,
+      "year": null,
+      "type": null,
+      "note": null,
+      "seconds": 1688,
+      "file": "shaaban-elsayad-ytx028.mp3",
+      "bytes": 20252908
+    }
+  ],
+  "alreadyInApp": {
+    "YT-002": "t223",
+    "YT-004": "t009",
+    "YT-010": "t115",
+    "YT-023": "t212",
+    "YT-024": "t044",
+    "YT-029": "YT-028",
+    "YT-030": "t033",
+    "YT-035": "t034",
+    "YT-041": "YTX-001",
+    "YT-043": "t011",
+    "YT-045": "t026",
+    "YT-049": "t122",
+    "YT-051": "t116",
+    "YT-052": "t196",
+    "YT-054": "t135",
+    "YT-072": "t091",
+    "YT-082": "t133",
+    "YT-083": "t120",
+    "YT-089": "t037",
+    "YT-110": "t181",
+    "YT-112": "t060",
+    "YT-116": "t108",
+    "YT-123": "YT-125",
+    "YT-128": "t018",
+    "YT-129": "t106",
+    "YT-130": "t148",
+    "YT-133": "t147",
+    "YT-134": "t146",
+    "YT-136": "t146",
+    "YT-144": "t087",
+    "YT-145": "YT-146",
+    "YT-155": "YT-152",
+    "YT-164": "t151",
+    "YT-169": "t125",
+    "YT-175": "t176",
+    "YT-177": "t169",
+    "YT-178": "t170",
+    "YT-183": "t024",
+    "YT-195": "t049",
+    "YT-202": "t002",
+    "YT-203": "t004",
+    "YT-220": "t190",
+    "YT-225": "t040",
+    "YT-229": "t040",
+    "YT-237": "t059",
+    "YT-244": "t119",
+    "YT-248": "YT-249",
+    "YT-250": "t105",
+    "YT-254": "t027",
+    "YT-256": "YT-251",
+    "YT-260": "t016",
+    "YT-264": "t031",
+    "YT-268": "t192",
+    "YT-270": "t130",
+    "YT-272": "YT-263",
+    "YT-282": "r18",
+    "YT-289": "t052",
+    "YT-290": "t136",
+    "YT-294": "t064",
+    "YT-296": "YT-293",
+    "YT-297": "YTX-012",
+    "YT-298": "t168",
+    "YT-309": "t028",
+    "YT-310": "YT-315",
+    "YT-317": "t127",
+    "YT-318": "t242",
+    "YT-320": "t006",
+    "YT-327": "t209",
+    "YT-328": "t209",
+    "YT-329": "t030",
+    "YT-331": "t029",
+    "YT-340": "t150",
+    "YT-342": "t057",
+    "YT-349": "t046",
+    "YT-352": "t113",
+    "YT-360": "t214",
+    "YT-370": "t012",
+    "YT-371": "r12",
+    "YT-372": "t012",
+    "YT-377": "t078",
+    "YT-379": "YT-376",
+    "YT-385": "YTX-020",
+    "YT-387": "YT-388",
+    "YT-389": "t165",
+    "YT-393": "t156",
+    "YT-394": "t207",
+    "YT-402": "YT-399",
+    "YT-407": "t080",
+    "YT-424": "t047",
+    "YT-432": "t174",
+    "YT-436": "t081",
+    "YT-445": "YT-446",
+    "YT-449": "t053",
+    "YT-453": "r29",
+    "YT-455": "t219",
+    "YT-459": "t218",
+    "YT-461": "t186",
+    "YT-462": "t186",
+    "YT-463": "t036",
+    "YT-484": "r34",
+    "YT-489": "YT-492",
+    "YT-490": "t121",
+    "YT-496": "YT-491",
+    "YT-497": "t114",
+    "YT-499": "t121",
+    "YT-502": "t173",
+    "YT-503": "t173",
+    "YTX-001": "YT-040",
+    "YTX-002": "t080",
+    "YTX-004": "t024",
+    "YTX-005": "t108",
+    "YTX-007": "t146",
+    "YTX-008": "t022",
+    "YTX-009": "YT-138",
+    "YTX-014": "t057",
+    "YTX-015": "YT-097",
+    "YTX-017": "YT-078",
+    "YTX-018": "t029",
+    "YTX-021": "t125",
+    "YTX-022": "t151",
+    "YTX-024": "YT-235",
+    "YTX-026": "t019"
+  }
+}
