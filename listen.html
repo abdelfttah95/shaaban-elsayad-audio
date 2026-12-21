@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تلاوات الشيخ شعبان الصياد</title>
+<meta name="description" content="استمع إلى التلاوة، أو افتحها في تطبيق «الصياد».">
+<meta property="og:type" content="website">
+<meta property="og:title" content="تلاوات الشيخ شعبان الصياد">
+<meta property="og:description" content="استمع إلى التلاوة، أو افتحها في تطبيق «الصياد».">
+<meta property="og:image" content="https://abdelfttah95.github.io/shaaban-elsayad-audio/icon.png">
+<meta name="theme-color" content="#0E4D45">
+<link rel="icon" href="icon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif; background: #fbfaf7; color: #1f2a28; line-height: 1.8; }
+  header { background: #0E4D45; color: #fff; padding: 18px; text-align: center; }
+  header img { width: 64px; height: 64px; border-radius: 16px; border: 2px solid #e9bf62; vertical-align: middle; }
+  header h1 { font-size: 20px; margin: 8px 0 0; }
+  main { max-width: 560px; margin: 0 auto; padding: 22px 18px 48px; }
+  .card { background: #fff; border: 1px solid #e6e1d6; border-radius: 18px; padding: 20px; }
+  .tag { display: inline-block; color: #b8862b; background: #f6ecd7; border-radius: 99px; padding: 0 12px; font-size: 13px; }
+  h2 { color: #0E4D45; font-size: 22px; margin: 10px 0 4px; }
+  .sub { color: #6b7472; font-size: 14px; margin: 0 0 14px; }
+  audio, video { width: 100%; margin-top: 6px; border-radius: 12px; }
+  video { background: #000; }
+  .btn { display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 17px; border-radius: 99px; padding: 13px 18px; margin-top: 14px; }
+  .primary { background: #0E4D45; color: #fff; }
+  .gold { background: #b8862b; color: #fff; }
+  .note { color: #6b7472; font-size: 13px; text-align: center; margin-top: 18px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <h1>تلاوات الشيخ شعبان الصياد</h1>
+</header>
+<main>
+  <div class="card">
+    <span class="tag" id="kind">تلاوة</span>
+    <h2 id="title">جارٍ التحميل…</h2>
+    <p class="sub" id="sub"></p>
+    <audio id="audio" class="hidden" controls preload="none"></audio>
+    <video id="video" class="hidden" controls preload="none" playsinline></video>
+    <a class="btn primary hidden" id="open">افتح في تطبيق «الصياد»</a>
+    <a class="btn gold" id="store" href="https://play.google.com/store/apps/details?id=com.shaabanelsayad.tilawat">حمّل التطبيق من Google Play</a>
+  </div>
+  <p class="note">أكثر من ٦٠٠ تلاوة للشيخ، مجانًا وبدون إعلانات، وتعمل بدون إنترنت بعد التحميل.</p>
+</main>
+<script>
+// A shared recording or video of the app «الصياد»: ?id=t123 (see src/lib/share.ts in the app).
+// The lists are the ones the app downloads (app-data/ in this repository).
+(function () {
+  var RAW = "https://raw.githubusercontent.com/abdelfttah95/shaaban-elsayad-audio/main/app-data/";
+  var PKG = "com.shaabanelsayad.tilawat";
+  var STORE = "https://play.google.com/store/apps/details?id=" + PKG;
+  var $ = function (id) { return document.getElementById(id); };
+  var id = new URLSearchParams(location.search).get("id") || "";
+  if (!/^[A-Za-z0-9_-]{1,60}$/.test(id)) return notFound();
+
+  // On Android the button opens the app at this recording, or Google Play if it is not installed.
+  if (/Android/i.test(navigator.userAgent)) {
+    var open = $("open");
+    open.href = "intent://play/" + encodeURIComponent(id) + "#Intent;scheme=shaabanelsayad;package=" + PKG +
+      ";S.browser_fallback_url=" + encodeURIComponent(STORE) + ";end";
+    open.classList.remove("hidden");
+  }
+
+  var cache = {};
+  function list(name) {
+    if (!cache[name]) cache[name] = fetch(RAW + name + ".json", { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
+    return cache[name];
+  }
+  var fileUrl = function (base, file) { return /^https:\/\//.test(file) ? file : base + file; };
+  var minutes = function (s) { return s ? Math.max(1, Math.round(s / 60)) + " دقيقة" : ""; };
+  var join = function (parts) { return parts.filter(Boolean).join("، "); };
+
+  function show(item) {
+    document.title = item.title + " — الشيخ شعبان الصياد";
+    $("title").textContent = item.title;
+    $("sub").textContent = item.sub || "";
+    $("kind").textContent = item.video ? "فيديو" : "تلاوة";
+    var el = $(item.video ? "video" : "audio");
+    el.src = item.url;
+    if (item.poster) el.poster = item.poster;
+    el.classList.remove("hidden");
+  }
+  function notFound() {
+    $("title").textContent = "لم نجد هذه التلاوة";
+    $("sub").textContent = "ربما تغيّر الرابط. تجد كل التلاوات في التطبيق.";
+  }
+
+  function findTrack() {
+    if (id === "bio") return list("rare-audio").then(function (d) {
+      var b = d.biography;
+      return { title: b.title, sub: join(["برنامج عن حياته", minutes(b.seconds)]), url: fileUrl(d.baseUrl, b.file) };
+    });
+    var m = /^s-(\d{1,3})$/.exec(id);
+    if (m) return list("catalog").then(function (d) {
+      var s = d.surahs.filter(function (x) { return x.n === +m[1]; })[0];
+      return s && s.audio ? { title: "سورة " + s.name, sub: "مرتّل", url: s.audio } : null;
+    });
+    if (/^v-/.test(id)) return list("videos").then(function (d) {
+      var v = d.videos.filter(function (x) { return "v-" + x.id === id; })[0];
+      if (!v) return null;
+      var item = {
+        video: true,
+        url: fileUrl(d.baseUrl, v.file),
+        poster: v.thumbnail ? fileUrl(d.baseUrl, v.thumbnail) : "",
+        title: v.title || "",
+        sub: v.subtitle || minutes(v.seconds),
+      };
+      if (item.title || !v.recording) return item;
+      return list("catalog").then(function (c) {
+        var r = c.recordings.filter(function (x) { return x.id === v.recording; })[0];
+        item.title = r ? r.title.replace(/#/g, " ").trim() : "فيديو";
+        return item;
+      });
+    });
+    var names = ["rare-audio", "telegram-audio", "youtube-audio"];
+    return Promise.all(names.map(list)).then(function (all) {
+      for (var i = 0; i < all.length; i++) {
+        var t = all[i].tracks.filter(function (x) { return x.id === id; })[0];
+        if (t) return { title: t.title, sub: join([t.place, t.year, minutes(t.seconds)]), url: fileUrl(all[i].baseUrl, t.file) };
+      }
+      return null;
+    });
+  }
+
+  findTrack().then(function (item) { item ? show(item) : notFound(); }).catch(notFound);
+})();
+</script>
+</body>
+</html>
