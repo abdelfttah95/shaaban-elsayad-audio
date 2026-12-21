@@ -76,7 +76,13 @@
     return cache[name];
   }
   var fileUrl = function (base, file) { return /^https:\/\//.test(file) ? file : base + file; };
-  var minutes = function (s) { return s ? Math.max(1, Math.round(s / 60)) + " دقيقة" : ""; };
+  // Like the app: «3 دقائق» to «10 دقائق», «دقيقتان», otherwise «دقيقة».
+  var minutes = function (s) {
+    if (!s) return "";
+    var m = Math.max(1, Math.round(s / 60));
+    if (m >= 60) return Math.floor(m / 60) + " س" + (m % 60 ? " " + (m % 60) + " د" : "");
+    return m === 2 ? "دقيقتان" : m >= 3 && m <= 10 ? m + " دقائق" : m + " دقيقة";
+  };
   var join = function (parts) { return parts.filter(Boolean).join("، "); };
 
   function show(item) {
