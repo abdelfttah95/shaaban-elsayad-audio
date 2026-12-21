@@ -1,5 +1,5 @@
 {
-  "_note": "Videos hosted with the app (GitHub release v3, see youtube-audio/videos.js). Each: id, file, bytes, seconds, thumbnail, and either recording (the catalog id it copies: gives title and subtitle, hides its YouTube entry) or title/subtitle/category.",
+  "_note": "Videos hosted with the app (GitHub release v3, see youtube-audio/videos.js). Each: id, file, bytes, seconds, thumbnail, and either recording (the catalog id it copies: gives title and subtitle, hides its YouTube entry) or title/subtitle/category. Optional added: \"YYYY-MM-DD\", the day it was added: «أُضيف حديثًا» on the home tab for 30 days, «جديد» for 14.",
   "baseUrl": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/",
   "videos": [
     {
@@ -10,7 +10,8 @@
       "file": "shaaban-elsayad-fi-buyut-allah-1.mp4",
       "bytes": 86433489,
       "seconds": 1287,
-      "thumbnail": "shaaban-elsayad-fi-buyut-allah-1.jpg"
+      "thumbnail": "shaaban-elsayad-fi-buyut-allah-1.jpg",
+      "added": "2026-12-20"
     },
     {
       "id": "YT-016",
