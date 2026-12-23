@@ -3,6 +3,18 @@
   "baseUrl": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/",
   "videos": [
     {
+      "id": "YT-311",
+      "recording": "YT-311",
+      "title": "برنامج «في بيوت الله» من مسجد السيدة زينب بالقاهرة",
+      "subtitle": "سورة النور من الآية 35 إلى 38، 1980، 9 دقائق، تلاوة مجوّدة «الله نور السماوات والأرض»",
+      "category": "program",
+      "file": "shaaban-elsayad-fi-buyut-allah-2.mp4",
+      "bytes": 119006060,
+      "seconds": 557,
+      "thumbnail": "shaaban-elsayad-fi-buyut-allah-2.jpg",
+      "added": "2026-12-23"
+    },
+    {
       "id": "fi-buyut-allah-1",
       "title": "برنامج «في بيوت الله» من مسجد الشيخ صالح الجعفري",
       "subtitle": "سورة يونس وسورة الفلق، الثمانينات، 21 دقيقة",
@@ -188,14 +200,6 @@
       "bytes": 69731885,
       "seconds": 2438,
       "thumbnail": "shaaban-elsayad-yt292.jpg"
-    },
-    {
-      "id": "YT-311",
-      "recording": "YT-311",
-      "file": "shaaban-elsayad-yt311.mp4",
-      "bytes": 18469922,
-      "seconds": 508,
-      "thumbnail": "shaaban-elsayad-yt311.jpg"
     },
     {
       "id": "YT-312",
