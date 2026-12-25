@@ -2020,7 +2020,7 @@
    "year": null,
    "type": null,
    "note": null,
-   "seconds": 0,
+   "seconds": 2434,
    "file": "shaaban-elsayad-t154.mp3",
    "bytes": 39000000
   },
@@ -2835,9 +2835,9 @@
    "year": "1976",
    "type": "fajr",
    "note": null,
-   "seconds": 1933,
-   "file": "shaaban-elsayad-t218.mp3",
-   "bytes": 30900000
+   "seconds": 2652,
+   "file": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/shaaban-elsayad-t218-full.mp3",
+   "bytes": 21219779
   },
   {
    "id": "t219",

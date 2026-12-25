@@ -527,6 +527,52 @@
    "seconds": 1778,
    "file": "shaaban-elsayad-r38.mp3",
    "bytes": 42668243
+  },
+  {
+   "id": "w01",
+   "title": "من سورتي الروم ولقمان",
+   "surahs": [
+    30,
+    31
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1865,
+   "file": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/shaaban-elsayad-w01.mp3",
+   "bytes": 14920507,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "w02",
+   "title": "سورة محمد الآيات (7-31)",
+   "surahs": [
+    47
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 1688,
+   "file": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/shaaban-elsayad-w02.mp3",
+   "bytes": 20251888,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "w03",
+   "title": "سورة الرعد الآيات (19-39)",
+   "surahs": [
+    13
+   ],
+   "place": null,
+   "year": null,
+   "type": null,
+   "note": null,
+   "seconds": 2449,
+   "file": "https://github.com/abdelfttah95/shaaban-elsayad-audio/releases/download/v3/shaaban-elsayad-w03.mp3",
+   "bytes": 29391091,
+   "added": "2026-12-25"
   }
  ],
  "biography": {
